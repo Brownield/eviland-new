@@ -1,0 +1,98 @@
+user
+: 
+{uuid: "a093d84c-3bee-47f6-a11d-96e6cdf53755", username: "Brownield", email: "admin@eviland.ru",…}
+accessToken
+: 
+null
+activated
+: 
+true
+ban
+: 
+null
+cloak
+: 
+null
+created
+: 
+"2025-02-13T17:43:47.277Z"
+email
+: 
+"admin@eviland.ru"
+perms
+: 
+["kernel.unicore.provider", "kernel.unicore.connect", "admin.dashboard", "admin.users.read",…]
+real
+: 
+0
+roles
+: 
+[{id: "admin", name: "Администратор", important: false, priority: 10},…]
+0
+: 
+{id: "admin", name: "Администратор", important: false, priority: 10}
+1
+: 
+{id: "default", name: "Игрок", important: true, priority: 0}
+serverId
+: 
+null
+skin
+: 
+null
+superuser
+: 
+true
+two_factor_enabled
+: 
+null
+updated
+: 
+"2025-02-13T17:45:20.000Z"
+username
+: 
+"Brownield"
+uuid
+: 
+"a093d84c-3bee-47f6-a11d-96e6cdf53755"
+virtual
+: 
+0
+
+
+<div style="
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.2);
+/* Rectangle 18 */
+    position: absolute;
+    width: 57px;
+    height: 19px;
+    left: 1236px;
+    /* top: 1px; */
+    margin-top: -23px;
+    /* color: rgb(255, 255, 255); */
+    /* font-family: Brutal Type; */
+    /* font-size: 14px; */
+    /* font-weight: 800; */
+    /* line-height: 17px; */
+    /* text-align: left; */
+"><div style="
+    background: rgb(140, 220, 38);
+/* Ellipse 9 */
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    left: 8px;
+    top: 4px;
+    border-radius: 41px;
+"></div>
+    <span style="
+    left: 25px;
+    position: absolute;
+    color: rgb(255, 255, 255);
+    font-family: Brutal Type;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 17px;
+    text-align: left;
+">152</span></div>
