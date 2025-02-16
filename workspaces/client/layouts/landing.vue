@@ -25,10 +25,10 @@
               <vs-button to="/start" size="large">Начать игру <i class="bx bx-play"></i></vs-button>
             </div>
           </no-ssr>
-          <div class="ms-2 d-none d-lg-block" style="font-size: 1.5rem">
+          <!-- <div class="ms-2 d-none d-lg-block" style="font-size: 1.5rem">
             <i v-if="$colorMode.preference == 'light'" @click="$unicore.switchTheme()" class="bx bxs-sun" style="cursor: pointer"></i>
             <i v-else @click="$unicore.switchTheme()" class="bx bxs-moon" style="cursor: pointer"></i>
-          </div>
+          </div> -->
         </template>
       </vs-navbar>
       <vs-sidebar absolute :open.sync="activeSidebar">

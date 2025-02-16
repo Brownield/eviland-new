@@ -96,10 +96,11 @@
     <no-ssr>
       <div class="d-flex flex-column social-blocks pt-3">
         <a v-if="config.public_link_discord" class="px-4 py-3 mt-3 discord" :href="config.public_link_discord" target="_blank">
-          <h2 class="m-0 d-flex align-items-center"><i class="bx bxl-discord-alt me-2"></i> Discord</h2>
+          <h2 class="m-0 d-flex align-items-center">
+            <i class="bx bxl-discord-alt me-2"></i> 
+            Discord
+          </h2>
           <div>
-            <div></div>
-            152
           </div>
         </a>
         <a v-if="config.public_link_vk" class="px-4 py-3 mt-3 vk" :href="config.public_link_vk" target="_blank">
@@ -108,9 +109,7 @@
         <a v-if="config.public_link_telegram" class="px-4 py-3 mt-3 telegram" :href="config.public_link_telegram" target="_blank">
           <h2 class="m-0 d-flex align-items-center"><i class="bx bxl-telegram me-2"></i> Telegram</h2>
         </a>
-        <a v-if="config.public_link_youtube" class="px-4 py-3 mt-3 youtube" :href="config.public_link_youtube" target="_blank">
-          <h2 class="m-0 d-flex align-items-center"><i class="bx bxl-youtube me-2"></i> YouTube</h2>
-        </a>
+        
       </div>
     </no-ssr>
   </div>
@@ -121,3 +120,19 @@ export default {
   props: ['config', 'onlines'],
 }
 </script>
+
+<style>
+.social_status {
+   height: 28px;
+    background: #00000052;
+    border-radius: 4px;
+    display: inline-block;
+    float: right;
+    padding: 0 8px;
+    box-sizing: border-box;
+    font-weight: 800;
+    font-size: 16px;
+    line-height: 28px;
+    color: #f1f1f1;
+}
+</style>

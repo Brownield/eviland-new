@@ -59,6 +59,12 @@
     transition: all 2s;
     transform: translateX(0);
     transition: transform 0.3s;
+
+    &__description {
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 22px;
+    }
   }
 
   .container {
@@ -90,13 +96,6 @@
 .download-content {
   span {
     font-weight: 500;
-  }
-}
-
-.dark-mode .header {
-  &::before {
-    background: url('/images/bg.jpg'), linear-gradient(180deg, var(--vs-theme-bg) 120px, rgba(var(--vs-background), 0.15));
-    background-position: center;
   }
 }
 

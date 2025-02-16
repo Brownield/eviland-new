@@ -102,7 +102,7 @@ export const envConfig: EnvConfig = {
   baseurl: env.get("BASEURL").required().asString(),
   devseed: env.get("DEV_SEED").default(0).asBool(),
 
-  sitename: env.get("SITENAME").default("UnicoreCMS").asString(),
+  sitename: env.get("SITENAME").default("Eviland").asString(),
 
   // Порты
   frontendPort: env.get("CLIENT_PORT").default(3000).asPortNumber(),

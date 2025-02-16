@@ -10,8 +10,8 @@
     <div class="container">
       <div class="h-100 d-flex flex-column justify-content-center">
         <div class="header-content">
-          <h1 class="mb-3">Играй в майнкрафт на серверах <b v-text="$config.sitename" /></h1>
-          <p class="mt-0 mb-2">
+          <h1 class="mb-3">Играй в майнкрафт на <br> <b>серверах Eviland</b></h1>
+          <p class="mt-0 mb-2 header-content__description">
             Раскрой возможности игры по новому <br />
           </p>
           <div class="d-flex justify-content-between mt-4" style="max-width: 250px">
