@@ -1,1 +1,0 @@
-export { MomentWrapper } from './moment';
