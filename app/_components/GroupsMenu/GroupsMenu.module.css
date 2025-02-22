@@ -1,0 +1,90 @@
+.wrapper {
+  position: relative;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.link {
+  font-size: 17px;
+  color: var(--color-text);
+  padding: 20px;
+}
+
+.link:hover {
+  cursor: pointer;
+  color: #fffffe;
+}
+
+.donate {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+}
+
+.donate svg {
+  fill: var(--color-main);
+  bottom: 7px;
+  position: absolute;
+  width: 10px !important;
+  height: 10px !important;
+}
+
+.enterAnimation {
+  opacity: 0;
+  margin-top: 5px;
+}
+
+.enterToAnimation {
+  opacity: 1;
+  margin-top: 0;
+}
+
+.tooltip {
+  position: absolute;
+  top: 70px;
+  display: none;
+  transition: margin-top .1s cubic-bezier(0, 1, 1, 1.5), opacity .1s;
+}
+
+.scrollBlock {
+  overflow-x: hidden;
+  overflow-y: auto;
+  max-height: 300px;
+  padding-right: 5px;
+}
+
+.content {
+  width: 220px;
+  padding: 5px;
+  border-radius: 15px;
+  background-color: rgba(35, 39, 42, 0.1);
+  backdrop-filter: blur(1.6842rem);
+  border: 1px solid rgba(51, 57, 61, 0.2);
+}
+
+.card {
+  display: block;
+  transition: .1s all;
+  cursor: pointer;
+  padding: 10px 12px;
+  user-select: none;
+  border-radius: 15px;
+  border: 1px solid transparent;
+}
+
+.card.active {
+  transform: scale(0.97);
+}
+
+.card:hover {
+  background-color: rgba(51, 57, 61, 0.05);
+  border: 1px solid rgba(51, 57, 61, 0.2);
+}
+
+.card:hover p {
+  color: var(--color-main);
+  font-weight: 600;
+}

@@ -1,0 +1,33 @@
+.item {
+  border-radius: 12px;
+  border: 2px dashed #2e3438;
+  padding: 10px;
+  display: inline-flex;
+  flex-flow: column nowrap;
+  cursor: pointer;
+}
+
+.item p {
+  margin-top: 5px;
+}
+
+.item:hover {
+  background-color: var(--bg-color-els);
+  border: 2px solid var(--bg-color-els-sec);
+}
+
+.item:active {
+  transform: scale(0.98);
+}
+
+.search {
+  max-width: 350px;
+  margin-top: 10px;
+}
+
+.container {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 4fr));
+  grid-gap: 15px;
+}

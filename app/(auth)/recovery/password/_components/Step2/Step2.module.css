@@ -1,0 +1,11 @@
+.desc {
+  font-size: 15px;
+  margin-top: 7px;
+  margin-bottom: 15px;
+}
+
+.actions {
+  position: absolute;
+  bottom: 35px;
+  align-items: center;
+}

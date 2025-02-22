@@ -1,0 +1,25 @@
+.title {
+  text-align: center;
+  font-size: 30px;
+}
+
+.subtext {
+  line-height: 23px;
+  font-size: 16px;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.subtext span {
+  color: var(--color-main);
+  font-weight: 600;
+}
+
+.actions {
+  justify-content: space-between;
+  display: flex;
+  flex-flow: row nowrap;
+  bottom: 35px;
+  position: absolute;
+  width: calc(100% - 70px);
+}

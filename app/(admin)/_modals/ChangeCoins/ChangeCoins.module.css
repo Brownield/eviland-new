@@ -1,0 +1,39 @@
+.desc {
+  margin: 10px 0 15px 0;
+  line-height: 23px;
+}
+
+.actions {
+  align-items: center;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+}
+
+.button {
+  margin-left: auto;
+}
+
+.success {
+  color: #99126b;
+  font-size: 14px;
+}
+
+.error {
+  color: #EB3941;
+  font-size: 14px;
+}
+
+.coins {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 15px;
+}
+
+.downShift {
+  color: #EB3941;
+}
+
+.upShift {
+  color: var(--color-main);
+}

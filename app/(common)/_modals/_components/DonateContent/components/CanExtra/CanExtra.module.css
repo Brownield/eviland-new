@@ -1,0 +1,15 @@
+.button {
+  width: 150px;
+  height: 35px;
+}
+
+.desc {
+  margin-bottom: 10px;
+}
+
+.link {
+  margin-top: 5px;
+  color: #99126b;
+  font-weight: 600;
+  cursor: pointer;
+}

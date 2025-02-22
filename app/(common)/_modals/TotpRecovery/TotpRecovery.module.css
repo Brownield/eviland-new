@@ -1,0 +1,29 @@
+.title {
+  margin-bottom: 10px;
+}
+
+.desc {
+  margin-bottom: 15px;
+  line-height: 23px;
+}
+
+.code {
+  display: flex;
+  justify-content: center;
+  width: calc(33.333% - 7px);
+  padding: 8px;
+  margin-right: 7px;
+  border-radius: 12px;
+  margin-bottom: 7px;
+  background-color: var(--bg-color-els);
+  border: 2px solid var(--bg-color-els-sec);
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #fffffe;
+  font-size: 18px;
+}
+
+.codesWrapper {
+  display: flex;
+  flex-flow: row wrap;
+}

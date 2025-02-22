@@ -1,0 +1,21 @@
+.content {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  flex-flow: column nowrap;
+
+  background-image: url(../../public/pattern-center-light.png);
+  background-size: 95%;
+  background-position: top center;
+  background-repeat: no-repeat repeat;
+}
+
+@media screen and (max-width: 768px) {
+  .content {
+    width: 100%;
+    min-height: 100vh;
+    flex-flow: column;
+    justify-content: start;
+  }
+}

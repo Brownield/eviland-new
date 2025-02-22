@@ -1,0 +1,81 @@
+.template {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-image: url(../../../public/pattern-center-light.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.overlay {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.wrapper {
+  max-width: 1200px;
+  display: flex;
+  justify-content: center;
+  flex-flow: row wrap;
+}
+
+.overlay > p {
+  line-height: 23px;
+  font-size: 17px;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+  max-width: 700px;
+}
+
+.card {
+  max-width: calc(33.33% - 15px);
+  background-color: #272c2f;
+  border: 1px solid #2a2f33;
+  padding: 15px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  border-radius: 7px;
+  transition: .2s all;
+}
+
+.card > h3 {
+  font-size: 19px;
+  margin-bottom: 5px;
+}
+
+.link {
+  font-size: 14px;
+  margin-top: 7px;
+  display: flex;
+  align-items: center;
+}
+
+.link svg {
+  transform: rotate(-90deg);
+  margin-left: 5px;
+  fill: #6078ff;
+  height: 9px;
+  width: 9px;
+}
+
+.card span, .link {
+  color: #6078ff;
+  font-weight: 600;
+}
+
+.card > p {
+  line-height: 22px;
+}
+
+.disabled {
+}
+
+.card:not(.disabled):hover {
+  cursor: pointer;
+  background-color: #2e3438;
+  border: 1px solid #343a3f;
+}

@@ -1,0 +1,21 @@
+.kill {
+  font-size: 15px;
+  margin-left: auto;
+  color: #FA6977;
+  align-items: center;
+  transition: .1s all;
+}
+
+.kill:hover {
+  cursor: pointer;
+}
+
+.kill:active {
+  transform: scale(0.95);
+}
+
+.kill svg {
+  margin-right: 10px;
+  width: 15px;
+  height: 15px;
+}

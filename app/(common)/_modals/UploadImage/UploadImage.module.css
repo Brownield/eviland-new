@@ -1,0 +1,10 @@
+.dropZone {
+  margin-top: 15px;
+  height: 200px;
+}
+
+.error {
+  color: var(--color-red);
+  font-size: 14px;
+  margin-top: 10px;
+}

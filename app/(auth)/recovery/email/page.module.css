@@ -1,0 +1,17 @@
+.desc {
+  font-size: 15px;
+  margin-top: 7px;
+  margin-bottom: 15px;
+  line-height: 20px;
+}
+
+.desc a {
+  color: var(--color-main);
+  font-weight: 600;
+}
+
+.actions {
+  position: absolute;
+  bottom: 35px;
+  align-items: center;
+}

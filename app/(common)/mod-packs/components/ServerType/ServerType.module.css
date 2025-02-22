@@ -1,0 +1,37 @@
+.tip {
+  max-width: 450px !important;
+  margin-bottom: 30px !important;
+}
+
+.info {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+.info svg {
+  width: 9px;
+  margin-left: 4px;
+  height: 9px;
+  fill: #818c99;
+}
+
+.subtitle {
+  margin-bottom: 7px;
+}
+
+.subtitle:not(:first-child) {
+  margin-top: 7px;
+}
+
+.typeServer {
+  margin-right: 5px;
+}
+
+.typeServer:not(:last-child)::after {
+  content: ', ';
+}
+
+.typeServer:hover {
+  color: #6078ff;
+}

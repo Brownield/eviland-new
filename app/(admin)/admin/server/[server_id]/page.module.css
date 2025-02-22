@@ -1,0 +1,47 @@
+.wrapper {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.title {
+  margin-bottom: 10px;
+}
+
+.container {
+  height: calc(100vh - 162px);
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.players {
+  max-height: 700px;
+  flex: 0 0 350px;
+}
+
+.avatar {
+  border-radius: 50% !important;
+}
+
+.player {
+  border-radius: 12px;
+  padding: 7px;
+  margin-bottom: 5px;
+  border: 2px solid var(--bg-color-els-sec);
+  background-color: var(--bg-color-els);
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.playerInfo {
+  display: flex;
+  flex-flow: column nowrap;
+}
+
+.playerInfo h3 {
+  font-size: 15px;
+}
+
+.playerInfo p {
+  font-size: 14px;
+}

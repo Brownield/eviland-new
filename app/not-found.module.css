@@ -1,0 +1,31 @@
+.wrapper {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 200px;
+}
+
+.wrapper h1 {
+  font-size: 50px;
+  margin: 15px 0;
+}
+
+.wrapper p {
+  line-height: 24px;
+  max-width: 500px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.overlay {
+  width: 100%;
+  background-image: url(../public/pattern-center-light.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: top center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}

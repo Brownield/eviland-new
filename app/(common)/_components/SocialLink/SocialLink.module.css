@@ -1,0 +1,44 @@
+.social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #272C2F;
+  border: 1px solid #2a2f33;
+  border-radius: 10px;
+  margin-right: 12px;
+  margin-bottom: 10px;
+  height: 55px;
+  width: 55px;
+  transition: .1s transform;
+  position: relative;
+}
+
+.social img {
+  width: 55%;
+  display: flex;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.social:active {
+  transform: scale(0.95);
+}
+
+.social:hover svg:first-child, .social:hover img:first-child {
+  opacity: .7;
+}
+
+.social svg, .social img {
+  transition: .2s opacity;
+  position: absolute;
+  width: 55%;
+}
+
+.social svg:first-child, .social img:first-child {
+  filter: blur(10px);
+  opacity: .3;
+}
+
+.tip {
+  max-width: 200px;
+}

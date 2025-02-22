@@ -1,0 +1,58 @@
+.enterPrice {
+  width: 100%;
+  height: 100%;
+}
+
+.wrapper {
+  position: relative;
+  display: flex;
+  flex-flow: column nowrap;
+  margin-bottom: 30px;
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 53px;
+  font-weight: 900;
+}
+
+.start {
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+}
+
+.launcherButton {
+  padding: 12px 13px;
+  width: 220px;
+  height: 100%;
+  font-size: 19px;
+}
+
+.splashesWrapper {
+  justify-content: center;
+  display: inline-flex;
+  flex-flow: column nowrap;
+  height: 35px;
+  margin-bottom: 37px;
+}
+
+.splash {
+  font-size: 30px;
+  font-weight: 400;
+  color: #acb9c9;
+}
+
+.online {
+  color: #858d9a;
+  margin-left: 7px;
+  font-size: 16px;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  display: flex;
+  height: 100%;
+}

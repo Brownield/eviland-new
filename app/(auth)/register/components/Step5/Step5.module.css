@@ -1,0 +1,17 @@
+.actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.next svg {
+  transform: rotate(-90deg);
+}
+
+.text {
+  margin-bottom: 15px;
+}
+
+.error {
+  color: var(--color-red);
+  font-size: 15px;
+}

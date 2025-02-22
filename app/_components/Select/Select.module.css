@@ -1,0 +1,123 @@
+.wrapper {
+  margin-bottom: 20px;
+}
+
+.wrapper.disabled {
+  opacity: .5;
+  pointer-events: none;
+}
+
+.wrapperBlock {
+  position: relative;
+}
+
+.input {
+  border-radius: 12px;
+  background-color: var(--bg-color-els) !important;
+  border: 2px solid var(--bg-color-els-sec);
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+}
+
+.input p {
+  margin-right: 10px;
+  color: #dadada;
+}
+
+.input svg {
+  margin-left: auto;
+  width: 11px;
+  height: 11px;
+  fill: var(--color-main);
+}
+
+.input:hover, .input:active {
+  transform: none;
+}
+
+.input.opened {
+  border-radius: 12px 12px 0 0;
+}
+
+.selectWrapper {
+  border: 2px solid #343a3f;
+  width: 100%;
+  top: 37px;
+  position: absolute;
+  z-index: 3;
+  border-radius: 0 0 12px 12px;
+  overflow: hidden;
+}
+
+.select {
+  max-height: 200px;
+  overflow: hidden;
+  overflow-y: auto;
+}
+
+.select::-webkit-scrollbar {
+  width: 3px;
+}
+
+.select::-webkit-scrollbar-thumb {
+  background: var(--bg-color-els-sec-scroll);
+}
+
+.select::-webkit-scrollbar-track-piece {
+  background: var(--bg-color-els);
+}
+
+.option, .input {
+  width: 100%;
+  font-size: 16px;
+  padding: 8px 14px;
+  cursor: pointer;
+  background-color: #2E3438;
+}
+
+.option:not(.cleared):hover {
+  background-color: #343a3f;
+}
+
+.cleared {
+  cursor: default;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+}
+
+.option svg {
+  fill: var(--color-main);
+  width: 12px;
+  height: 12px;
+  margin-left: auto;
+}
+
+.activeOption {
+  text-align: left;
+  width: 100%;
+}
+
+.tooltip {
+  margin-top: 5px;
+  font-size: 12px;
+  margin-left: 7px;
+  color: var(--color-light);
+}
+
+.annotationIcon {
+  max-width: 300px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+.annotationIcon svg {
+  width: 9px;
+  margin-left: 4px;
+  height: 9px;
+  fill: #818c99;
+}

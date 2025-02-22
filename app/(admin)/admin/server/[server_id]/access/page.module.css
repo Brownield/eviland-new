@@ -1,0 +1,49 @@
+.overlay {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-column-gap: 20px;
+}
+
+.desc {
+  max-width: 400px;
+  margin: 7px 0;
+}
+
+.button {
+  margin-top: 7px;
+  height: 35px !important;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 7px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  align-items: center;
+  border: 1px solid var(--bg-color-els-sec);
+  background-color: var(--bg-color-els);
+}
+
+.card svg {
+  width: 13px;
+  height: 13px;
+  fill: #a0a0a1;
+  cursor: pointer;
+  transition: .2s fill;
+}
+
+.card svg:hover {
+   fill: #f5222d;
+}
+
+.name {
+  color: var(--color-dark-title);
+  font-weight: 600;
+  font-size: 17px;
+}
+
+.subtitle {
+  margin-top: 2px;
+  font-size: 14px;
+}

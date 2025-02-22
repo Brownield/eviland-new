@@ -1,0 +1,158 @@
+.wrapperAccount {
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+  position: relative;
+  margin-left: auto;
+}
+
+.username {
+  margin-right: 15px;
+  font-size: 21px;
+  font-weight: 900;
+  text-align: right;
+  line-height: 20px;
+}
+
+.username::first-letter {
+  text-transform: uppercase;
+}
+
+.accountMenu {
+  background-color: transparent;
+  position: absolute;
+  top: 35px;
+  right: 0;
+  display: none;
+  padding-top: 25px;
+  transition: margin-top .1s cubic-bezier(0, 1, 1, 1.5);
+}
+
+.enterAnimation {
+  margin-top: 5px;
+}
+
+.enterToAnimation {
+  margin-top: 0;
+}
+
+.contentAccountMenu {
+  width: 300px;
+  padding: 10px;
+  border-radius: 18px;
+  position: relative;
+  background-color: rgba(35, 39, 42, 0.1);
+  backdrop-filter: blur(1.6842rem);
+  border: 1px solid rgba(51, 57, 61, 0.2);
+}
+
+.role {
+  text-align: right;
+  margin-right: 15px;
+  font-size: 12px;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.role:hover {
+  color: #B8B8D2;
+}
+
+.linkMenu {
+  user-select: none;
+  font-size: 17px;
+  cursor: pointer;
+  display: flex;
+  margin-top: 3px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  align-items: center;
+  border: 1px solid transparent;
+  transition: all .1s;
+}
+
+.linkMenu:active {
+  transform: scale(.97);
+}
+
+.linkMenu svg {
+  height: 17px;
+  width: 17px;
+  fill: #99126b;
+  margin-right: 14px;
+}
+
+.linkMenu:hover {
+  color: #fffffe;
+  font-weight: 600;
+  background-color: rgba(51, 57, 61, 0.05);
+  border: 1px solid rgba(51, 57, 61, 0.2);
+}
+
+.logoutLink svg {
+  fill: #fa6977;
+}
+
+.hr {
+  display: flex;
+  justify-content: center;
+}
+
+.hr hr {
+  margin-top: 12px;
+  margin-bottom: 10px;
+  border: none;
+  height: 2px;
+  border-radius: 1px;
+  background-color: rgba(51, 57, 61, 0.5);
+  width: 15px;
+}
+
+.headerTooltipMenu {
+  margin-top: 10px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.headerTooltipMenu h4 {
+  font-size: 27px;
+  font-weight: 900;
+}
+
+.headerTooltipMenu h4::first-letter {
+  text-transform: uppercase;
+}
+
+.headerTooltipMenu p {
+  margin-top: 2px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.headerTooltipMenu p:hover {
+  color: #B8B8D2;
+}
+
+.activeUserNameBlock {
+  opacity: 0.3;
+  transform: scale(0.90);
+}
+
+.wrapperUsername {
+  transition: transform .15s cubic-bezier(0, 1, 1, 1.5), opacity .15s;
+}
+
+.avatar {
+  cursor: pointer;
+  height: 35px;
+  width: 35px;
+  image-rendering: pixelated;
+  transition: transform .1s;
+  border-radius: 50% !important;
+}
+
+.avatar:active {
+  transform: scale(0.95);
+}

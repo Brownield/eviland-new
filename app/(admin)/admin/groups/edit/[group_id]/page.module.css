@@ -1,0 +1,105 @@
+.container {
+  padding-bottom: 10px;
+}
+
+.main {
+  margin-top: 10px;
+  width: 350px;
+}
+
+.about {
+  margin-top: 3px;
+  font-size: 15px;
+}
+
+.infoBlock {
+  max-width: 350px;
+  flex: 0 0 350px;
+  margin-left: 15px;
+}
+
+.imageRight {
+  border-radius: 12px;
+  margin-top: 5px;
+  max-height: 150px;
+  max-width: 100%;
+}
+
+.color {
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.colorInput {
+  width: 190px;
+}
+
+.colorInputGame {
+  width: 100px;
+  margin-left: 10px;
+}
+
+.color span {
+  display: flex;
+  border: 1px solid #2e3438;
+  width: 40px;
+  flex: 0 0 40px;
+  height: 40px;
+  margin-left: 10px;
+  border-radius: 12px;
+}
+
+.swap {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.swap > div {
+  width: calc(50% - 5px);
+}
+
+.swap > div:nth-of-type(2) {
+  margin-left: 10px;
+}
+
+.addRight {
+  width: 350px;
+  margin-left: 15px;
+}
+
+.area {
+  height: 125px;
+}
+
+.area textarea {
+  resize: none;
+  height: 100%;
+}
+
+.image {
+  height: 100%;
+  width: 100%;
+}
+
+.result {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.success {
+  color: var(--color-main);
+  font-size: 14px;
+  margin-left: 12px;
+}
+
+.sendWrapper {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.sendWrapper > * {
+  margin-right: 15px;
+}

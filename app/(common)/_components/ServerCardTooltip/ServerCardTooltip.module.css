@@ -1,0 +1,48 @@
+.wrapper {
+  padding: 15px;
+}
+
+.image {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100px;
+  width: 100%;
+  border-radius: 12px 12px 0 0;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.blurOut {
+  z-index: 1;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  background-color: rgba(0, 0, 0, .2);
+  backdrop-filter: blur(2px);
+}
+
+.info {
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  flex-flow: column nowrap;
+}
+
+.info p {
+  font-weight: 600;
+  font-size: 18px;
+  margin-top: 5px;
+  color: white;
+}
+
+.slog {
+  color: white;
+  font-weight: 900;
+  font-size: 25px;
+}

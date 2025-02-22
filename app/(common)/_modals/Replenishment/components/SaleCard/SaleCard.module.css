@@ -1,0 +1,44 @@
+.card {
+  margin-bottom: 7px;
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px dashed transparent;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: flex-start;
+  opacity: .6;
+}
+
+.card:not(.active) {
+  cursor: pointer;
+}
+
+.descSale {
+  margin-top: 5px;
+  font-size: 15px;
+}
+
+.expires {
+  margin-top: 5px;
+  font-size: 13px;
+  color: #6078ff;
+}
+
+.name {
+  font-size: 16px;
+}
+
+.card.active, .card:hover {
+  opacity: 1;
+  border: 2px dashed #2e3438;
+}
+
+.sale {
+  flex: 0 0 auto;
+  margin-left: auto;
+  font-size: 14px;
+  padding: 2px 7px;
+  border-radius: 7px;
+  color: #fffffe;
+  font-weight: 600;
+}

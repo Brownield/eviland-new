@@ -1,0 +1,88 @@
+.role {
+  padding: 10px;
+  border-radius: 15px;
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+  margin-top: 10px;
+
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: stretch;
+}
+
+.line {
+  border-radius: 7px;
+  opacity: .7;
+  width: 7px;
+  margin-right: 10px;
+}
+
+.container {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-column-gap: 20px;
+}
+
+.about p {
+  line-height: 23px;
+  margin-top: 10px;
+}
+
+.info p {
+  font-size: 14px;
+}
+
+.icon {
+  display: inline;
+}
+
+.icon svg {
+  fill: #5a6c7d;
+  margin-top: 4px;
+  margin-left: 5px;
+  height: 10px;
+  cursor: pointer;
+}
+
+.wrapperDelete {
+  display: flex;
+  flex-flow: row nowrap;
+  margin-left: auto;
+}
+
+.action {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+  transition: .1s all;
+  margin-left: 10px;
+}
+
+.action:not(.hidden) {
+  cursor: pointer;
+}
+
+.action:not(.hidden):active {
+  transform: scale(0.95);
+}
+
+.action svg {
+  fill: #f5222d;
+  width: 50%;
+}
+
+.hidden svg {
+  fill: #5a6c7d;
+}
+
+.newRole {
+  margin-top: 10px;
+  height: 35px !important;
+  border-radius: 12px !important;
+}

@@ -1,0 +1,17 @@
+.action {
+  display: flex;
+  justify-content: right;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.action .error {
+  margin-right: 15px;
+  color: var(--color-red);
+  font-size: 13px;
+}
+
+.desc {
+  margin: 10px 0 15px 0;
+  line-height: 23px;
+}

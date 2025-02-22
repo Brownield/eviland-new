@@ -1,0 +1,418 @@
+.overlay {
+  width: 100%;
+}
+
+.header {
+  position: relative;
+  overflow: hidden;
+  height: 370px;
+  width: 100%;
+  display: flex;
+  align-content: center;
+}
+
+.headerContent {
+  z-index: 0;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+}
+
+.headerContent video {
+  -o-object-fit: cover;
+  object-fit: cover;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.main {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 0 20px;
+  border-top: 5px solid #2e3438;
+  min-height: calc(100vh - 400px);
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 1000px;
+  width: 100%;
+}
+
+.topMain {
+  margin-top: 10px;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.avatarContainer {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  margin-top: -70px;
+  margin-right: 20px;
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 50%;
+  border: 5px solid #23272A;
+}
+
+.onlineStatus {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  border: 5px solid #23272A;
+  background-color: #23272A;
+  height: 25px;
+  width: 25px;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.noFriends p {
+  text-align: center;
+  padding: 0 20px;
+  margin: 50px 0;
+  font-size: 15px;
+}
+
+.noFriends p b {
+  color: #fffffe;
+}
+
+.onlineStatus > div {
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+}
+
+.game {
+  background-color: #00c27d;
+}
+
+.online {
+  background-color: #46b2fa;
+}
+
+.offline {
+  background-color: #818c99;
+}
+
+.username {
+  display: flex;
+  align-items: center;
+}
+
+.projectLogo {
+  margin-left: 10px;
+  height: 21px;
+  width: 18px;
+}
+
+.tip {
+  border-radius: 12px !important;
+  max-width: 300px;
+}
+
+.wrapper {
+  margin-top: 20px;
+  display: flex;
+  align-items: stretch;
+  flex-flow: row nowrap;
+}
+
+.rightBar {
+  flex: 0 0 350px;
+  width: 350px;
+  margin-left: 20px;
+}
+
+.content {
+  width: calc(100% - 370px);
+  flex: 1 0 calc(100% - 370px);
+}
+
+.block {
+  padding: 15px;
+  border-radius: 15px;
+  background-color: #272C2F;
+  border: 1px solid #2a2f33;
+  margin-bottom: 15px;
+}
+
+.block h3 {
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+}
+
+.pictures {
+  margin-top: 12px;
+  overflow: hidden;
+  border-radius: 15px;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.inGame {
+  border-radius: 0;
+  margin-top: 7px;
+  flex-flow: row wrap;
+}
+
+.inGame .pic {
+  width: 32.4989%;
+  margin-top: 5px;
+}
+
+.inGame .pic:nth-of-type(1) {
+  border-top-left-radius: 15px !important;
+}
+
+.inGame .pic:nth-of-type(3) {
+  border-top-right-radius: 15px !important;
+}
+
+.inGame .pic:nth-of-type(4) {
+  border-bottom-left-radius: 15px !important;
+}
+
+.inGame .pic:nth-of-type(6) {
+  border-bottom-right-radius: 15px !important;
+}
+
+.pic {
+  border-radius: 7px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 33.333%;
+  width: 33.333%;
+}
+
+.pic:not(:last-of-type) {
+  margin-right: 5px;
+}
+
+.count {
+  margin-left: auto;
+  color: #626d7a;
+  font-size: 16px;
+}
+
+.friend {
+  width: 100%;
+  padding: 5px;
+  margin-top: 5px;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  transition: .2s;
+  user-select: none;
+  border-radius: 12px;
+  border: 2px solid transparent;
+}
+
+.friend:hover {
+  cursor: pointer;
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+}
+
+.avatarFriend {
+  display: flex !important;
+  border-radius: 50% !important;
+  margin-left: 5px !important;
+  margin-right: 10px !important;
+}
+
+.status {
+  font-size: 15px;
+}
+
+.friendsContainer {
+  margin-top: 10px;
+}
+
+.finances {
+  margin-top: 10px;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.finance:not(:last-of-type) {
+  margin-right: 10px;
+}
+
+.finance {
+  padding: 15px;
+  flex: 1 0 calc(50% - 5px);
+  border-radius: 12px;
+  border: 2px dashed #2e3438;
+}
+
+.finance b {
+  font-weight: 900;
+  font-size: 27px;
+  color: #fffffe;
+}
+
+.topContainer {
+  display: flex;
+  flex-flow: row nowrap;
+  flex: 1 0;
+}
+
+.actions {
+  display: flex;
+  flex-flow: row nowrap;
+  margin-top: 5px;
+  margin-left: auto;
+}
+
+.friendButton {
+  margin-left: 10px;
+  box-shadow: none !important;
+  border-radius: 15px !important;
+  height: 36px !important;
+  font-size: 15px !important;
+}
+
+.friendButton:hover, .friendButton:active {
+  transform: none !important;
+}
+
+.closeButton {
+  width: 36px !important;
+  padding: 0 !important;
+  background-color: #fc8c92 !important;
+}
+
+.closeButton svg {
+  width: 12px !important;
+  height: 12px !important;
+  margin-left: 0 !important;
+}
+
+.shipped {
+  position: relative;
+}
+
+.loading {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(255, 255, 255, .5);
+}
+
+.action {
+  margin: 0;
+  font-weight: 400;
+  font-size: 14px;
+  user-select: none;
+  padding: 7px 12px;
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+  cursor: pointer;
+  color: #fffffe !important;
+}
+
+.rejectIco {
+  height: 13px;
+  width: 13px;
+  margin-right: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rejectIco svg {
+  opacity: .7;
+  height: 13px;
+  width: 13px;
+  transition: opacity .1s;
+}
+
+.action:hover {
+  background-color: rgba(174, 183, 194, .12);
+}
+
+.action:hover svg {
+  opacity: 1;
+}
+
+.action:active svg {
+  transform: scale(0.95);
+}
+
+.action .rejectIco svg {
+  transform: scale(1.02);
+  fill: #EB3941 !important;
+}
+
+.jointContainer {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-column-gap: 5px;
+  grid-row-gap: 10px;
+}
+
+.joint {
+
+}
+
+.avatarJointFriend {
+  border-radius: 50% !important;
+  margin-right: 0 !important;
+}
+
+.andMore {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #6078ff;
+}
+
+.addGift {
+  cursor: pointer;
+  color: #6078ff;
+}
+
+.link {
+  cursor: pointer;
+  color: var(--color-text);
+}
+
+.link:hover {
+  color: #fffffe;
+}
+
+.link svg {
+  margin-top: 3px;
+  fill: #6078ff;
+  height: 12px;
+  width: 12px;
+}
+
+.complaints {
+  color: #fc3549;
+  font-weight: 600;
+}

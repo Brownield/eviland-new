@@ -1,0 +1,49 @@
+.overlay {
+  border-radius: 12px;
+  padding: 4px 0 0 4px;
+  background-color: var(--bg-color-blocks);
+  border: 1px solid var(--bg-color-blocks-sec);
+}
+
+.overlay button {
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 4px;
+  margin-bottom: 4px;
+  background-color: var(--bg-color-els);
+  border: 1px solid var(--bg-color-els-sec);
+  padding: 7px;
+  border-radius: 10px;
+  color: #fffffe;
+  transition: .1s transform;
+}
+
+.overlay button:active {
+  transform: scale(0.95);
+}
+
+.overlay button p {
+  color: #fffffe;
+  line-height: 18px;
+  padding: 0 5px;
+}
+
+.overlay button.active p {
+  color: var(--color-main);
+}
+
+.overlay button svg {
+  width: 19px;
+  height: 19px;
+  vertical-align: top;
+}
+
+.overlay button.active {
+  color: var(--color-main);
+  background-color: var(--bg-color-els-sec);
+  border: 1px solid var(--bg-color-els-sec-scroll);
+}
+
+.floating {
+  padding-left: 20px;
+}

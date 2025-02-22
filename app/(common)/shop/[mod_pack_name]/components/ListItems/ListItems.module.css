@@ -1,0 +1,12 @@
+.container {
+  display: grid;
+  grid-gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  position: relative;
+}
+
+.item {
+  position: relative;
+  aspect-ratio: 1/1;
+  max-width: 200px;
+}

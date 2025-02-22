@@ -1,0 +1,134 @@
+.animated {
+  max-width: 33%;
+  flex: 1 0 calc(33.333% - 20px);
+  margin: 10px;
+}
+
+.item {
+  height: 100%;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: .2s all;
+  display: flex;
+  flex-flow: column nowrap;
+  background-color: #272C2F;
+}
+
+.item header {
+  position: relative;
+}
+
+.item header h2 {
+  font-weight: 900;
+  font-size: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.item header p {
+  color: #212529;
+  font-size: 15px;
+}
+
+.item main {
+  margin: 10px 0;
+  width: 100%;
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  cursor: default;
+}
+
+.item main::-webkit-scrollbar {
+  width: 5px;
+}
+
+.item main::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 5px;
+}
+
+.item main::-webkit-scrollbar-track-piece {
+  background: transparent;
+  border-radius: 3px;
+}
+
+.item main p {
+  text-align: start;
+}
+
+.item:hover {
+  transform: scale(1.03);
+}
+
+.animated:nth-of-type(1n) .item:hover {
+  background: linear-gradient(145deg, #69d8fa25, #69fa8b25);
+}
+
+.animated:nth-of-type(2n) .item:hover {
+  background: linear-gradient(145deg, #6977fa25, #69faec25);
+}
+
+.animated:nth-of-type(3n) .item:hover {
+  background: linear-gradient(145deg, #fa697725, #faec6925);
+}
+
+.animated:hover:nth-of-type(1n) main::-webkit-scrollbar-thumb {
+  background: #69d8fa30;
+}
+
+.animated:hover:nth-of-type(2n) main::-webkit-scrollbar-thumb {
+  background: #6977fa30;
+}
+
+.animated:hover:nth-of-type(3n) main::-webkit-scrollbar-thumb {
+  background: #fa697730;
+}
+
+.animated:hover:nth-of-type(1n) header h2 {
+  color: #69d8fa;
+}
+
+.animated:hover:nth-of-type(2n) header h2 {
+  color: #6977fa;
+}
+
+.animated:hover:nth-of-type(3n) header h2 {
+  color: #fa6977;
+}
+
+.item footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.desc {
+  padding: 0 10px;
+}
+
+.desc p {
+  font-size: 14px;
+}
+
+.button {
+  height: 35px;
+}
+
+.animated:nth-of-type(1n) .button {
+  background: linear-gradient(145deg, #69d8fa50 -60%, #69fa8b50);
+}
+
+.animated:nth-of-type(2n) .button {
+  background: linear-gradient(145deg, #6977fa50 -60%, #69faec50);
+}
+
+.animated:nth-of-type(3n) .button {
+  background: linear-gradient(145deg, #fa697750 -60%, #faec6950);
+}
+
+.button:active {
+  transform: none;
+}

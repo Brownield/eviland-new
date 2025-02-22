@@ -1,0 +1,16 @@
+.title {
+  margin-bottom: 10px;
+}
+
+.desc {
+  line-height: 23px;
+  max-width: 550px;
+}
+
+.actions > * {
+  margin-right: 15px;
+}
+
+.tryLogins {
+  margin-top: 15px;
+}

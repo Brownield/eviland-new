@@ -1,0 +1,64 @@
+.desc {
+  margin-top: 7px;
+  max-width: 500px;
+}
+
+.container {
+  margin: 15px 0;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.progress {
+  width: 150px;
+  margin-right: 15px;
+  border: 2px dashed #2e3438;
+  border-radius: 15px;
+  padding: 10px 15px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.progress p {
+  font-weight: 400;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.progress h4 {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.progress:first-child h4 {
+  color: #FC902A;
+}
+
+.progress:nth-of-type(2) h4 {
+  color: #A98DEB;
+}
+
+.progress:nth-of-type(3) h4 {
+  color: #06C1FB;
+}
+
+.monitorings {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.card {
+  align-items: center;
+  padding: 10px;
+  border: 2px dashed #2e3438;
+  display: flex;
+  border-radius: 12px;
+  margin-top: 15px;
+  margin-right: 10px;
+}
+
+.card img {
+  margin-right: 10px;
+  height: 18px;
+}

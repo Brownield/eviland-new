@@ -1,0 +1,19 @@
+.restart {
+  flex: 0 0 38px;
+  margin-right: 10px;
+  border-radius: 12px;
+  padding: 0;
+  height: 38px;
+  width: 38px;
+  display: inline-flex;
+  justify-content: center;
+  background-color: #FF9F40 !important;
+}
+
+.restart svg {
+  padding-top: 1px;
+  margin: 0;
+  height: 18px;
+  width: 18px;
+  vertical-align: top;
+}

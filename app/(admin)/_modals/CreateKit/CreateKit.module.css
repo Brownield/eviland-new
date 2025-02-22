@@ -1,0 +1,25 @@
+.prices {
+  grid-gap: 15px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.actions {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+}
+
+.actions > * {
+  margin-left: 15px;
+}
+
+.error {
+  color: var(--color-red);
+  font-size: 14px;
+}
+
+.desc {
+  line-height: 23px;
+  margin: 10px 0 15px 0;
+}

@@ -1,0 +1,42 @@
+.rightInput {
+  margin-top: 15px;
+}
+
+.wrapperInputs {
+  grid-column-gap: 15px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.context {
+  font-weight: 600 !important;
+  font-family: Consolas, 'Courier New', monospace !important;
+}
+
+.context::placeholder {
+  font-family: var(--font-main) !important;
+}
+
+.input {
+  margin-bottom: 15px !important;
+}
+
+.buttonWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: right;
+}
+
+.error {
+  color: #EB3941;
+  font-size: 14px;
+  margin-right: 15px;
+}
+
+.button {
+  height: 35px;
+}
+
+.button:hover {
+  transform: none !important;
+}

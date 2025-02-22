@@ -1,0 +1,53 @@
+.code {
+  display: block;
+  white-space: pre-line
+}
+
+.code>* {
+  color: #7b93a9;
+  line-height: 16px;
+  font-size: 13px;
+  font-family: "Cascadia Code", sans-serif !important;
+}
+
+
+.code a {
+  color: #6078ff;
+}
+
+.code a:hover {
+  text-decoration: underline;
+}
+
+
+.ansi-bold {
+  font-weight: 600;
+}
+
+.ansi-black-fg {
+  color: #5a6c7d;
+}
+
+.ansi-white-fg {
+  color: #7792af;
+}
+
+.ansi-red-fg {
+  color: #FA6977;
+}
+
+.ansi-green-fg {
+  color: #99126b;
+}
+
+.ansi-yellow-fg {
+  color: #FF9F40;
+}
+
+.ansi-magenta-fg {
+  color: #FF77FF;
+}
+
+.ansi-cyan-fg {
+  color: #52D3F5;
+}

@@ -1,0 +1,142 @@
+.editor p {
+  line-height: 1.5em;
+  font-size: 19px;
+}
+
+.editor h3 {
+  font-size: 20px;
+}
+
+.editor>* {
+  margin-bottom: 10px;
+}
+
+.editor li {
+  list-style: unset;
+  margin-left: 20px;
+  margin-top: 5px;
+}
+
+.editor li::marker {
+  color: var(--color-main);
+}
+
+.editor ul,
+.editor ol {
+  padding-left: 10px;
+  margin: 7px 0;
+}
+
+.editor * {
+  word-break: break-word;
+}
+
+.editor a {
+  color: #6078ff;
+}
+
+.editor strong {
+  color: #fffffe;
+}
+
+.editor blockquote {
+  border-left: 5px solid var(--color-main);
+  padding-left: 12px;
+  margin: 7px 0;
+  color: #5a6c7d;
+}
+
+.editor pre {
+  display: flex;
+  flex-flow: row wrap;
+  background-color: var(--bg-color-blocks);
+  border: 1px solid var(--bg-color-blocks-sec);
+  padding: 10px;
+  margin: 7px 0;
+  border-radius: 8px;
+}
+
+.editor hr {
+  margin-top: 20px;
+  margin-bottom: 25px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.editor hr::after {
+  display: block;
+  content: "";
+  background-color: var(--color-main);
+  width: 100px;
+  border-radius: 4px;
+  height: 3px;
+}
+
+.editor :not(pre) code {
+  background-color: var(--bg-color-blocks);
+  border: 1px solid var(--bg-color-blocks-sec);
+  padding: 2px 4px;
+  margin: 0 4px;
+  font-size: 17px;
+  border-radius: 8px;
+}
+
+.editor img {
+  background-color: var(--bg-color-blocks);
+  border: 2px solid var(--bg-color-blocks-sec);
+  width: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.actions {
+  margin-top: 15px;
+}
+
+.editingActions {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 15px;
+}
+
+.editing {
+  width: 100%;
+  border-radius: 15px;
+  padding: 15px;
+  background-color: var(--bg-color-blocks);
+  border: 1px solid var(--bg-color-blocks-sec);
+}
+
+.desc {
+  line-height: 23px;
+  margin-top: 7px;
+  margin-bottom: 15px;
+}
+
+.delete {
+  margin-left: auto;
+}
+
+.tags {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 7px;
+}
+
+.tags p {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 3px;
+  background-color: #99126b55;
+  color: var(--color-main);
+  font-weight: 600;
+}
+
+.add {
+  cursor: pointer;
+}
+
+.tip {
+  padding: 5px !important;
+}

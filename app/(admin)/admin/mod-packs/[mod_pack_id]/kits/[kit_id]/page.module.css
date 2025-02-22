@@ -1,0 +1,89 @@
+.container {
+  margin-top: 5px;
+  display: flex;
+  flex-flow: row wrap;
+  max-width: 500px;
+}
+
+.item {
+  border-radius: 12px;
+  padding: 7px;
+  height: 50px;
+  width: 50px;
+  border: 2px solid var(--bg-color-els-sec);
+  background-color: var(--bg-color-els);
+  overflow: hidden;
+  margin-top: 5px;
+  margin-right: 5px;
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-content: center;
+}
+
+.image {
+  height: 100%;
+  width: 100%;
+}
+
+.amount {
+  border-radius: 12px 0 12px 0;
+  padding: 3px 5px;
+  line-height: 10px;
+  border: 1px solid var(--bg-color-els-sec-scroll);
+  background-color: var(--bg-color-els-sec);
+  color: #99126b;
+  font-weight: 600;
+  font-size: 12px;
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+}
+
+.add {
+  cursor: pointer;
+}
+
+.add:active {
+  transform: scale(0.95);
+}
+
+.icon {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon svg {
+  transform: rotate(45deg);
+  height: 12px;
+  width: 12px;
+  fill: #99126b;
+}
+
+.item:hover .delete {
+  display: inline-flex;
+}
+
+.delete {
+  cursor: pointer;
+  display: none;
+  border-radius: 0 12px 0 12px;
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  height: 22px;
+  justify-content: center;
+  align-items: center;
+  width: 30px;
+  border: 1px solid var(--bg-color-els-sec-scroll);
+  background-color: var(--bg-color-els-sec);
+}
+
+.delete svg {
+  margin-right: 3px;
+  height: 12px;
+  fill: var(--color-red);
+}

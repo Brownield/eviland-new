@@ -1,0 +1,21 @@
+
+.overlay {
+  display: flex;
+  flex-flow: column nowrap;
+}
+
+.actions {
+  justify-content: right;
+  margin-top: 20px;
+  display: flex;
+}
+
+.button {
+  margin-left: 15px;
+}
+
+.desc {
+  margin-top: 10px;
+  line-height: 23px;
+  margin-bottom: 15px;
+}

@@ -1,0 +1,99 @@
+.overlay > h3 {
+  margin-bottom: 10px;
+}
+
+.overlay > h3:not(:first-child) {
+  margin-top: 10px;
+}
+
+.container {
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.item {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  padding: 5px;
+  margin-bottom: 5px;
+  margin-right: 5px;
+  border-radius: 12px;
+  background-color: #2e3438 !important;
+  border: 1px solid #343a3f;
+  overflow: hidden;
+}
+
+.iconItem {
+  width: 100%;
+  height: 100%;
+}
+
+.wrapperButtons {
+  display: flex;
+  margin-top: 15px;
+  align-items: center;
+  justify-content: right;
+}
+
+.wrapperButtons > * {
+  margin-left: 15px;
+}
+
+.amount {
+  font-weight: 600;
+  line-height: 14px;
+  padding: 1px 4px 0 4px;
+  font-size: 12px;
+  position: absolute;
+  color: var(--color-main);
+  bottom: -1px;
+  right: -1px;
+  border-radius: 8px 0 12px 0;
+  background-color: #2e3438;
+  border: 1px solid #343a3f;
+}
+
+.tooltip {
+  border: 1px solid #2e3438;
+  padding: 7px 12px;
+  background-color: #fff;
+  border-radius: 12px;
+}
+
+.overlaySuccess {
+  min-height: 300px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapperSuccess {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.wrapperSuccess > svg {
+  width: 50px;
+  height: 50px;
+  fill: var(--color-main);
+  margin-bottom: 20px;
+}
+
+.wrapperSuccess > p {
+  max-width: 350px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.buttonSuccess {
+  height: 35px;
+}
+
+.error {
+  font-size: 14px;
+  color: var(--color-red);
+}

@@ -1,0 +1,31 @@
+.title {
+  margin-bottom: 7px;
+}
+
+.desc {
+  max-width: 420px;
+}
+
+.email {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  padding: 10px 0;
+  margin-top: 10px;
+  max-width: 630px;
+  border-top: 2px dashed #2e3438;
+}
+
+.email span {
+  font-weight: 600;
+  color: #fffffe;
+  margin-left: auto;
+}
+
+.change {
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: 5px;
+  color: #6078ff;
+  font-size: 14px;
+}

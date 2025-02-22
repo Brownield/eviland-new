@@ -1,0 +1,292 @@
+.container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.container.onlyUserName {
+  justify-content: left;
+}
+
+.icon {
+  border-radius: 8px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-right: 10px;
+  background-color: #23272A;
+  vertical-align: bottom;
+  position: relative;
+  display: inline-flex;
+  image-rendering: pixelated;
+}
+
+.bottomOnline {
+  bottom: 0;
+  border-bottom: 3px dashed #46b2fa;
+  height: 7px;
+  width: 100%;
+  position: absolute;
+  overflow: hidden;
+  border-radius: 0 0 7px 7px;
+}
+
+.nickname {
+  background: none !important;
+  display: inline-flex;
+  padding: 0;
+  font-weight: 600;
+  margin: 0;
+  color: #fffffe;
+}
+
+.icon:active {
+  transform: scale(.95);
+}
+
+.tooltip {
+  position: absolute;
+  z-index: 10;
+  min-width: 300px;
+  border-radius: 13px;
+  background-color: rgba(39, 44, 47, 0.8);
+  border: 1px solid #2a2f33;
+  bottom: calc(100% + 10px);
+}
+
+.content {
+  padding: 15px;
+  position: relative;
+}
+
+.content::before {
+  overflow: hidden;
+  border-radius: 13px;
+  left: 0;
+  top: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  content: "";
+  position: absolute;
+  backdrop-filter: blur(1.6842rem);
+}
+
+.tooltip h2 {
+  font-weight: 800;
+}
+
+.status {
+  max-width: 300px;
+  margin-top: 0 !important;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.header {
+  height: 115px;
+}
+
+.back {
+  background-size: cover;
+  background-position: center;
+  border-radius: 13px 13px 0 0;
+  margin: -15px;
+  height: 70px;
+}
+
+.avatar {
+  position: absolute;
+  left: 15px;
+  top: 32px;
+  border: 4px solid #272C2F;
+  border-radius: 50%;
+  height: 80px;
+  width: 80px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+}
+
+.blackout {
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, .3);
+  transition: .1s all;
+}
+
+.blackout p {
+  font-size: 12px;
+  font-weight: 800;
+  color: #fff;
+}
+
+.blackout:hover {
+  opacity: 1;
+}
+
+.avatar:active {
+  transform: scale(0.95);
+}
+
+.test {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.test > div {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.test > div:first-child {
+  align-items: flex-start;
+}
+
+.test > div:last-child {
+  align-items: flex-end;
+}
+
+.test > div > h3 {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 10px;
+}
+
+.test > div > p, .text {
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+.roles {
+  max-width: 300px;
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.roles h4 {
+  font-size: 17px;
+  margin-bottom: 4px;
+  font-weight: 800;
+}
+
+.role {
+  margin-right: 7px;
+  margin-top: 7px;
+  padding: 3px 8px;
+  font-size: 13px;
+  border-radius: 4px;
+}
+
+.line {
+  margin-left: 75px;
+  display: flex;
+  padding: 10px;
+  margin-top: 10px;
+  margin-right: -15px;
+}
+
+.ellipsis {
+  margin-left: auto;
+}
+
+.action {
+  margin: 0;
+  font-weight: 400;
+  font-size: 14px;
+  user-select: none;
+  padding: 7px 12px;
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+  cursor: pointer;
+  color: var(--color-text) !important;
+}
+
+.action:hover {
+  background-color: #343a3f;
+  color: #fffffe !important;
+}
+
+.plus svg {
+  transform: rotate(45deg);
+  width: 10px !important;
+  height: 10px !important;
+  fill: #00c27d !important;
+}
+
+.action:active .plus svg {
+  transform: rotate(45deg);
+}
+
+.trash svg {
+  transform: scale(1.02);
+  fill: #EB3941 !important;
+}
+
+.svgIco {
+  height: 13px;
+  width: 13px;
+  margin-right: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.svgIco svg {
+  opacity: .7;
+  height: 13px;
+  width: 13px;
+  transition: opacity .1s;
+}
+
+.action:hover svg {
+  opacity: 1;
+}
+
+.action:active svg {
+  transform: scale(0.95);
+}
+
+.action .accept svg {
+  fill: #00c27d !important;
+}
+
+.action .reject svg {
+  transform: scale(1.02);
+  fill: #EB3941 !important;
+}
+
+.actionLiner {
+  height: 1px;
+  margin: 5px;
+  background-color: #343a3f;
+}
+
+.info, .inGame {
+  display: flex;
+  align-items: center;
+}
+
+.info {
+  cursor: pointer;
+}
+
+.info svg {
+  width: 9px;
+  margin-left: 4px;
+  height: 9px;
+  fill: #818c99;
+}

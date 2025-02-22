@@ -1,0 +1,90 @@
+
+.console {
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 12px;
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+  height: calc(100vh - 260px);
+  max-height: 700px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.console.fully {
+  height: calc(100vh - 170px);
+  max-height: 100%;
+}
+
+.closed {
+  flex-flow: column nowrap;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.closed h4 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.console::-webkit-scrollbar {
+  width: 7px;
+}
+
+.console::-webkit-scrollbar-thumb {
+  background: var(--bg-color-els-sec-scroll);
+  border-radius: 5px;
+}
+
+.console::-webkit-scrollbar-track-piece {
+  background: transparent;
+  border-radius: 3px;
+}
+
+.laps {
+  margin-top: 10px;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.laps > div {
+  align-items: center;
+  margin-right: 10px;
+  display: inline-flex;
+  padding: 7px 12px;
+  border-radius: 12px;
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+}
+
+.clear, .fullscreen {
+  cursor: pointer;
+  transition: .1s transform;
+}
+
+.clear:active, .fullscreen:active {
+  transform: scale(0.95);
+}
+
+.clear svg {
+  margin-right: 7px;
+  width: 15px;
+  height: 15px;
+}
+
+.fullscreen {
+  height: 38px;
+  width: 38px;
+  padding: 0 !important;
+  justify-content: center;
+  margin-right: 0 !important;
+}
+
+.fullscreen svg {
+  width: 17px;
+  height: 17px;
+}

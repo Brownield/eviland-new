@@ -1,0 +1,49 @@
+.mods {
+  padding-top: 15px;
+  column-count: 3;
+}
+
+.desc {
+  max-width: 500px;
+  margin-top: 10px;
+  line-height: 22px;
+}
+
+.charredBlock {
+  break-inside: avoid;
+}
+
+.filter {
+  display: flex;
+  margin: 10px 15px;
+  font-size: 19px;
+  font-weight: 600;
+  color: #6078ff;
+}
+
+.charredBlock:first-child .filter {
+  margin: 0 15px 10px 15px;
+}
+
+.contextMenu {
+  width: 200px;
+  z-index: 10;
+  position: absolute;
+  border-radius: 12px;
+  box-shadow: var(--shadow-secondary);
+  padding: 5px;
+  background-color: #fff;
+  opacity: 1;
+  transition: opacity 0.5s linear;
+}
+
+.contextLink {
+  user-select: none;
+  border-radius: 12px;
+  padding: 7px 12px;
+}
+
+.contextLink:hover {
+  cursor: pointer;
+  background-color: #f5f5f6;
+}

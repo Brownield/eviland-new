@@ -1,0 +1,10 @@
+.actions {
+  position: absolute;
+  bottom: 35px;
+  right: 35px;
+}
+
+.desc {
+  margin-top: 10px;
+  line-height: 23px;
+}

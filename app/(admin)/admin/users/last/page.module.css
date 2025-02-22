@@ -1,0 +1,60 @@
+.containerSearchUsers .item {
+  flex: 0 0 calc(33.333% - 10px);
+  width: calc(33.333% - 10px);
+  margin-right: 10px;
+  border-radius: 12px;
+  border: 2px dashed #2e3438;
+  padding: 10px;
+  margin-top: 10px;
+  display: inline-flex;
+  flex-flow: column nowrap;
+  cursor: pointer;
+}
+
+.containerSearchUsers .item p {
+  margin-top: 5px;
+}
+
+.wrapperLastRegs {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  max-width: 800px;
+}
+
+.cardUserReg {
+  align-items: center;
+  display: flex;
+  width: 100%;
+  padding: 7px;
+  border-radius: 12px;
+  margin-top: 5px;
+  border: 2px solid transparent;
+}
+
+.cardUserReg:nth-of-type(2n - 1) {
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+}
+
+.infoRegUser {
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.time {
+  color: #818c99;
+}
+
+.name {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.desc {
+  margin: 10px 0;
+  max-width: 600px;
+  line-height: 23px;
+}

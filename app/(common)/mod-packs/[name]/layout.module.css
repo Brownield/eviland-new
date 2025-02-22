@@ -1,0 +1,35 @@
+
+.back {
+  display: flex;
+  flex-flow: row nowrap;
+  color: #969daa;
+  font-size: 16px;
+  align-items: center;
+  margin-bottom: 15px;
+  margin-top: -10px;
+
+  transition: .2s color;
+}
+
+.back:hover {
+  color: #fffffe;
+}
+
+.back:hover svg {
+  fill: var(--color-main);
+}
+
+.back svg {
+  width: 12px;
+  height: 12px;
+  transform: rotate(90deg);
+  margin-right: 7px;
+  fill: #969daa;
+  transition: .2s fill;
+}
+
+.nav {
+  width: 100%;
+  margin: 15px 0;
+  max-width: 900px;
+}

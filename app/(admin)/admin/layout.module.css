@@ -1,0 +1,18 @@
+.overlay {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.content {
+  width: calc(100% - 330px);
+  padding: 15px 15px 15px 0;
+  margin-left: 330px;
+  flex: 1 0 auto;
+}
+
+.block {
+  border-radius: 15px;
+  padding: 20px;
+  background-color: var(--bg-color-blocks);
+  border: 1px solid var(--bg-color-blocks-sec);
+}

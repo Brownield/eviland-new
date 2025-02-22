@@ -1,0 +1,87 @@
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 330px;
+  padding: 15px;
+  height: 100%;
+}
+
+.nav {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  flex-flow: column nowrap;
+  border-radius: 15px;
+  height: 100%;
+  background-color: var(--bg-color-blocks);
+  border: 1px solid var(--bg-color-blocks-sec);
+}
+
+.nav > h1 {
+  width: calc(100% - 40px);
+  text-align: left;
+  margin: 10px 20px 20px;
+}
+
+.nav > a:hover, .nav > a.active {
+  color: #fffffe;
+  font-weight: 600;
+  background-color: var(--bg-color-els);
+  border: 1px solid var(--bg-color-els-sec);
+}
+
+.nav > a {
+  border: 1px solid transparent;
+  margin-bottom: 7px;
+  padding: 10px 10px 10px 15px;
+  width: 100%;
+  border-radius: 15px;
+  display: flex;
+}
+
+.nav > hr {
+  height: 2px;
+  width: 35px;
+  border-radius: 4px;
+  background-color: var(--bg-color-els-sec);
+  margin: 10px 0 17px 0;
+}
+
+.avatar {
+  border-radius: 50% !important;
+}
+
+.account {
+  padding: 0 10px;
+  margin-top: 5px;
+  margin-bottom: 25px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+}
+
+.accountInfo h3 {
+
+}
+
+.accountInfo p {
+  font-size: 15px;
+  margin-top: 1px;
+}
+
+.tip {
+  height: 20px;
+  min-width: 20px;
+  margin-left: auto;
+  padding: 0 6px;
+  border-radius: 10px;
+  font-size: 12px;
+  background-color: var(--color-red);
+  color: #fff;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

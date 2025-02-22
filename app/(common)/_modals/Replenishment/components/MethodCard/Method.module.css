@@ -1,0 +1,43 @@
+.method {
+  margin-right: 10px;
+  height: 40px;
+  width: 40px;
+  border-radius: 10px;
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+  margin-bottom: 15px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: .1s all;
+  user-select: none;
+}
+
+.method.active {
+  border: 2px solid var(--color-main);
+}
+
+.method:hover:not(.active) {
+  border: 2px solid #6A737D;
+  cursor: pointer;
+}
+
+.method:hover:not(.active) img:first-child {
+  opacity: .8;
+}
+
+.method img:first-child {
+  filter: blur(12px);
+  opacity: .3;
+}
+
+.method img {
+  transition: .1s all;
+  width: 50%;
+  position: absolute;
+}
+
+.method:active:not(.active) {
+  transform: scale(0.95);
+}

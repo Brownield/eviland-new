@@ -1,0 +1,35 @@
+.selectSpace {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-column-gap: 15px;
+}
+
+.area {
+  margin-bottom: 15px !important;
+}
+
+.checkbox {
+  margin-bottom: 10px !important;
+}
+
+.wrapperCheckbox {
+  margin-left: 12px;
+  position: relative;
+}
+
+.title {
+  margin-bottom: 15px;
+}
+
+.buttonWrapper {
+  margin-top: auto;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+}
+
+.error {
+  margin-right: 15px;
+  font-size: 14px;
+  color: #f5222d;
+}

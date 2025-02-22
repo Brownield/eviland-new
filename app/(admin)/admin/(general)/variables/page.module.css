@@ -1,0 +1,24 @@
+.actions {
+  margin-top: 15px;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.error {
+  margin-left: 10px;
+  font-size: 15px;
+  color: #EB3941;
+}
+
+.desc {
+  max-width: 800px;
+  margin: 15px 0;
+  line-height: 24px;
+}
+
+.container {
+  display: grid;
+  grid-gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+}

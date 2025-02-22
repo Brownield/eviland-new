@@ -1,0 +1,10 @@
+.selectPeriod {
+  display: flex;
+  flex-flow: row nowrap;
+  margin-top: 15px;
+}
+
+.selectMonth {
+  margin-right: 15px;
+  width: 170px;
+}

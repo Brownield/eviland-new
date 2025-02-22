@@ -1,0 +1,22 @@
+:root {
+  --color-main: #99126b;
+  --color-title: #fffffe;
+  --color-text: #acb9c9;
+
+  --bg-color: #23272A;
+
+  --bg-color-blocks: #272c2f;
+  --bg-color-blocks-sec: #2a2f33;
+
+  --bg-color-els: #2e3438;
+  --bg-color-els-sec: #343a3f;
+  --bg-color-els-sec-scroll: #3d4449;
+
+  --color-red: #fa6977;
+  --color-green: #a0d911;
+  --color-orange: #FF9F40;
+  --color-blue: #6078ff;
+
+  --color-light: #767f8a;
+  --input-color: #5a646c;
+}

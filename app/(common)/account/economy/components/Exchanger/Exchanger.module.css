@@ -1,0 +1,46 @@
+.desc {
+  margin-top: 10px;
+  max-width: 450px;
+  line-height: 23px;
+}
+
+.exchangerWrapper {
+  margin-top: 15px;
+  max-width: 325px;
+}
+
+.exchanger {
+  width: 325px;
+  display: flex;
+  align-items: center;
+}
+
+.enterCoins {
+  width: 140px;
+}
+
+.button {
+  height: 35px;
+  border-radius: 10px;
+}
+
+.balance {
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+.balance span {
+  color: var(--color-title);
+}
+
+.icon svg {
+  margin: 0 15px 0 15px;
+  width: 17px;
+  height: 17px;
+  fill: #818c99;
+}
+
+.inp {
+  width: 135px;
+  text-align: center;
+}

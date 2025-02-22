@@ -1,0 +1,27 @@
+.desc {
+  margin: 7px 0 15px 0;
+  max-width: 700px;
+  line-height: 22px;
+}
+
+.button {
+  margin-top: 5px;
+  border-radius: 12px;
+}
+
+.tips {
+  display: block;
+  margin-top: 3px;
+  font-size: 13px;
+}
+
+.error {
+  font-size: 14px;
+  color: #f5222d;
+  margin-top: 7px;
+}
+
+.declare {
+  margin-left: 15px;
+  background-color: #EB394115 !important;
+}

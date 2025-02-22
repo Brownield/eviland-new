@@ -1,0 +1,90 @@
+.title {
+  margin-bottom: 7px;
+}
+
+.title:not(:first-child) {
+  margin-top: 10px;
+}
+
+.desc {
+  max-width: 420px;
+}
+
+.wrapper {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.wrapper > svg {
+  width: 30px;
+  height: 30px;
+}
+
+.wrapper > p {
+  user-select: none;
+  cursor: pointer;
+  padding: 5px 10px;
+  font-size: 17px;
+  color: #fffffe;
+  font-weight: 600;
+}
+
+.card {
+  margin-top: 10px;
+  display: flex;
+  border-radius: 12px;
+  padding: 7px;
+  align-items: center;
+  max-width: 300px;
+  transition: .1s background-color;
+}
+
+.icon {
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: auto;
+  cursor: pointer;
+}
+
+.icon svg {
+  fill: #818c99;
+  height: 12px;
+  width: 12px;
+  transition: .2s all;
+}
+
+.icon:hover svg {
+  fill: #EB3941;
+  transform: rotate(90deg);
+}
+
+.card img {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+}
+
+.card span {
+  color: #fffffe;
+  font-size: 18px;
+  font-weight: 600;
+  margin-left: 12px;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+}
+
+.disText {
+  max-width: 400px;
+  margin-top: 10px;
+}
+
+.disText a {
+  color: #fffffe;
+  font-weight: 600;
+}

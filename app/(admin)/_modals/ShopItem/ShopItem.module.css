@@ -1,0 +1,45 @@
+.wrapper {
+  display: flex;
+  flex-flow: column nowrap;
+  height: 360px;
+}
+
+.priceWrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-column-gap: 10px;
+}
+
+.wrapperTexts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-column-gap: 10px;
+}
+
+.desc {
+  line-height: 23px;
+  margin: 10px 0 15px 0;
+  max-width: 600px;
+}
+
+.nbtInput {
+  font-family: Consolas, 'Courier New', monospace !important;
+}
+
+.actions {
+  margin-top: 10px;
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+  justify-content: right;
+}
+
+.actions > * {
+  margin-left: 15px;
+}
+
+.err {
+  font-size: 14px;
+  color: #fc3549;
+}

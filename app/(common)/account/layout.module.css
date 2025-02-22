@@ -1,0 +1,31 @@
+.overlay {
+  padding-top: 100px !important;
+}
+
+.wrapper {
+  align-items: flex-start;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.content {
+  margin-left: 30px;
+  flex: 1 0 calc(100% - 300px);
+  background-color: var(--bg-color-blocks);
+  border: 1px solid var(--bg-color-blocks-sec);
+  border-radius: 12px;
+  margin-bottom: 15px;
+  position: relative;
+  padding: 25px;
+}
+
+@media screen and (max-width: 768px) {
+  .wrapper {
+    width: 100%;
+    min-height: 100vh;
+    flex-flow: column;
+    justify-content: start;
+  }
+}

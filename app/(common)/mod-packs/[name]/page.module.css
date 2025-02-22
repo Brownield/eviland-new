@@ -1,0 +1,24 @@
+.featuresContainer {
+  margin: 15px 0;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.features {
+  flex: 1 0 auto;
+}
+
+.title {
+  margin-bottom: 15px;
+}
+
+.description {
+  white-space: pre-wrap;
+  line-height: 1.5em;
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.worlds {
+  flex: 0 0 300px;
+}

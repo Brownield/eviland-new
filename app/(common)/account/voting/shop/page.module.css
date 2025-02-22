@@ -1,0 +1,88 @@
+.desc {
+  margin-top: 7px;
+  max-width: 500px;
+}
+
+.container {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.shopCard {
+  margin-top: 15px;
+  margin-right: 10px;
+  padding: 15px;
+  border-radius: 15px;
+  border: 2px dashed #2e3438;
+  transition: .2s all;
+}
+
+.shopCard h2 {
+  font-size: 27px;
+  letter-spacing: .5px;
+  margin-bottom: 5px;
+}
+
+.shopCard p {
+  font-size: 14px;
+}
+
+.price {
+  font-weight: 600;
+  margin-top: 7px;
+}
+
+.shopCard:hover {
+  cursor: pointer;
+  border: 2px dashed #2e3438;
+}
+
+.shopCard:nth-of-type(5) h2 {
+  color: #ee548f;
+}
+
+.shopCard:nth-of-type(5):hover {
+  border-bottom: 2px dashed #ee548f;
+}
+
+.shopCard:nth-of-type(4) h2 {
+  color: #6ae5e0;
+}
+
+.shopCard:nth-of-type(4):hover {
+  border-bottom: 2px dashed #6ae5e0;
+}
+
+.shopCard:nth-of-type(3) h2 {
+  color: #A98DEB;
+}
+
+.shopCard:nth-of-type(3):hover {
+  border-bottom: 2px dashed #A98DEB;
+}
+
+.shopCard:nth-of-type(2) h2 {
+  color: #f39d51;
+}
+
+.shopCard:nth-of-type(2):hover {
+  border-bottom: 2px dashed #f39d51;
+}
+
+.shopCard:nth-of-type(1) h2 {
+  color: #b1e060;
+}
+
+.shopCard:nth-of-type(1):hover {
+  border-bottom: 2px dashed #b1e060;
+}
+
+.balance {
+  margin-top: 10px;
+}
+
+.error {
+  margin-top: 7px;
+  font-size: 15px;
+  color: var(--color-red);
+}

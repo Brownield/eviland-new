@@ -1,0 +1,145 @@
+.selectBuyType {
+  display: inline-flex;
+}
+
+.selectBuyType p {
+  padding: 7px 13px;
+  border-radius: 12px;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.selectBuyType p:first-child:not(:last-child) {
+  margin-right: 3px;
+}
+
+.selectBuyType p.active:hover {
+  cursor: default;
+}
+
+.selectBuyType p.active {
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+}
+
+.overlay {
+  height: 620px;
+  align-items: stretch;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.options {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: space-between;
+  position: relative;
+  z-index: 1;
+  flex: 0 0 calc(50% - 15px);
+  margin-left: 15px;
+}
+
+.info {
+  flex: 0 0 calc(50% - 15px);
+}
+
+.card {
+  cursor: not-allowed;
+  background-color: var(--fill-blocks);
+  border-radius: 8px;
+  padding: 10px 3px 10px 10px;
+  display: flex;
+  justify-content: space-between;
+  flex-flow: row nowrap;
+}
+
+.card:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.card.enable {
+  cursor: pointer;
+}
+
+.subTitle {
+  margin: 10px 0;
+}
+
+.error {
+  margin-top: 3px;
+  font-size: 13px;
+  color: #fa6977;
+}
+
+.card:not(.enable) .infoCard h4,
+.card:not(.enable) .infoCard .infoDesc {
+  opacity: 0.5;
+}
+
+.loading {
+  height: 100%;
+  width: 100%;
+  background-color: #ffffff99;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+}
+
+.listItem {
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.price {
+  height: 50px;
+  align-items: center;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+}
+
+.topEffect {
+  position: relative;
+}
+
+.topEffect::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 0;
+  height: 4px;
+  background-color: #39C039;
+  width: 50px;
+}
+
+.wrapperInfo {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.desc {
+  margin-bottom: 7px;
+  line-height: 22px;
+}
+
+.priceSpan {
+  font-size: 14px;
+  font-weight: 400;
+  color: #46b2fa;
+}
+
+.link {
+  font-weight: 600;
+}
+
+.link:hover {
+  color: #99126b;
+}
+
+.title {
+  margin-bottom: 10px;
+}

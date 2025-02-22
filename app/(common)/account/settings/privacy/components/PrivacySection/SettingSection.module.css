@@ -1,0 +1,48 @@
+.section {
+  max-width: 80%;
+  display: flex;
+  padding: 7px;
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+
+  border-radius: 12px;
+  align-items: center;
+  flex-flow: row nowrap;
+}
+
+.sub {
+  max-width: calc(80% - 10px);
+  margin-left: 10px;
+}
+
+.section:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.section > p {
+  margin-left: 7px;
+  display: flex;
+  flex: 1 0 auto;
+}
+
+.section > div {
+  min-width: 230px;
+}
+
+.section > div > div {
+  margin-bottom: 0 !important;
+}
+
+@media screen and (max-width: 1450px) {
+  .section {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .section {
+    max-width: 100%;
+    width: 100%;
+  }
+}

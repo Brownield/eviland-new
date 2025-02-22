@@ -1,0 +1,11 @@
+.actions {
+  display: flex;
+  position: absolute;
+  bottom: 35px;
+  width: calc(100% - 70px);
+  justify-content: space-between;
+}
+
+.next svg {
+  transform: rotate(-90deg);
+}

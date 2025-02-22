@@ -1,0 +1,110 @@
+.wrapperTip {
+  display: flex;
+  align-items: center;
+}
+
+.info {
+  max-width: 300px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+.info svg {
+  width: 9px;
+  margin-left: 4px;
+  height: 9px;
+  fill: #818c99;
+}
+
+.title {
+  margin-bottom: 15px;
+}
+
+.wrapper {
+  width: 300px;
+}
+
+.button {
+  margin-right: 15px;
+  border-radius: 12px;
+  height: 35px;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  position: sticky;
+  bottom: 35px;
+  left: 0;
+}
+
+.error {
+  color: #fc3549;
+  font-size: 14px;
+}
+
+.container {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.container textarea {
+  font-family: "Cascadia Code", sans-serif !important;
+  font-size: 13px !important;
+  line-height: 17px !important;
+}
+
+.wrapper2 {
+  width: 550px;
+  margin-left: 20px;
+}
+
+.area {
+  min-height: 192px;
+  font-family: "Segoe UI", sans-serif !important;
+}
+
+.add {
+  border: 2px solid var(--bg-color-els-sec) !important;
+  background-color: var(--bg-color-els) !important;
+  color: var(--color-main) !important;
+  padding: 9px !important;
+  cursor: pointer !important;
+}
+
+.add svg {
+  width: 20px;
+  height: 20px;
+  transform: rotate(45deg);
+}
+
+.delete {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.incVersion {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 10px;
+}
+
+.incVersion > *:first-child {
+  flex: 1 0 calc(100% - 50px) !important
+}
+
+.incVersion > .add {
+  border-radius: 12px;
+  height: 40px;
+  width: 40px;
+  transition: .1s transform;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 !important;
+}
+
+.incVersion > .add:active {
+  transform: scale(0.97);
+}

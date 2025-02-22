@@ -1,0 +1,59 @@
+.download {
+  border-radius: 25px 5px 5px 25px;
+  padding: 12px 18px;
+  color: #fffffe;
+  background-color: var(--color-main);
+  display: flex;
+  align-items: center;
+  transition: background-color .1s;
+}
+
+.download svg {
+  margin-right: 7px;
+  width: 15px;
+  height: 15px;
+}
+
+.download:hover {
+  background-color: var(--color-main);
+}
+
+.wrapper {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.extension {
+  cursor: pointer;
+  margin-left: 2px;
+  border-radius: 5px 25px 25px 5px;
+  padding: 12px 18px;
+  color: #fffffe;
+  background-color: var(--color-main);
+}
+
+.moreExtensions {
+  padding: 5px;
+}
+
+.tip {
+  padding: 3px 3px 0 3px !important;
+  display: flex !important;
+  flex-flow: column nowrap;
+}
+
+.downloadExt {
+  display: flex;
+  padding: 5px 7px;
+  color: var(--color-text);
+  border-radius: 8px;
+  margin-bottom: 3px;
+}
+
+.downloadExt:hover {
+  font-weight: 600;
+  color: var(--color-main);
+  background-color: rgba(39, 44, 47, 0.4);
+}

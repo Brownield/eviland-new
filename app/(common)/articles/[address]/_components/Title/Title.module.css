@@ -1,0 +1,9 @@
+.title {
+  width: 100%;
+  background: transparent;
+  color: #fffffe;
+  border: none;
+  font-weight: 900;
+  font-size: 35px !important;
+  margin-bottom: 15px;
+}

@@ -1,0 +1,27 @@
+.overlay {
+  position: relative;
+  margin-top: 10px;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.overlay.disabled {
+  opacity: .5;
+  pointer-events: none;
+}
+
+.overlayInput {
+  flex: 1 0 auto;
+}
+
+.commandExecute {
+  flex: 1 0 auto;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.executeCommand {
+  height: 38px;
+  margin-left: 10px;
+  border-radius: 12px;
+}

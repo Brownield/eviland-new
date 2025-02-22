@@ -1,0 +1,184 @@
+.overlay h2 {
+  font-size: 22px;
+}
+
+.overlay h2:not(:first-of-type) {
+  margin-top: 20px;
+}
+
+.desc {
+  line-height: 23px;
+  max-width: 500px;
+  margin: 7px 0 20px 0;
+}
+
+.container {
+  display: grid;
+  grid-gap: 30px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.card {
+  min-width: 330px;
+  display: flex;
+  flex-flow: row nowrap;
+  position: relative;
+}
+
+.card:not(:nth-of-type(3n))::before {
+  content: "";
+  right: -15px;
+  position: absolute;
+  border-right: 2px dashed #2e3438;
+  height: calc(100% - 20px);
+  top: 10px;
+}
+
+.card::after {
+  content: "";
+  bottom: -15px;
+  position: absolute;
+  border-bottom: 2px dashed #2e3438;
+  width: calc(100% - 20px);
+  left: 10px;
+}
+
+.card:nth-last-of-type(3)::after,
+.card:nth-last-of-type(2)::after,
+.card:nth-last-of-type(1)::after {
+  border-bottom: 2px dashed transparent;
+}
+
+.image {
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+  height: 100%;
+  aspect-ratio: 10/16;
+  margin-right: 10px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.information {
+  flex: 1 0 65%;
+}
+
+.servers {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: stretch;
+}
+
+.server {
+  cursor: pointer;
+  margin-top: 7px;
+  padding: 7px 12px;
+  border-radius: 12px;
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+  transition: .2s all;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.server:hover {
+  transform: scale(1.03);
+}
+
+.server:active {
+  transform: scale(1.00);
+}
+
+.serverInfo {
+  display: flex;
+  flex-flow: column nowrap;
+  flex: 1 0 calc(100% - 30px);
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon svg {
+  height: 12px;
+  width: 12px;
+  fill: var(--color-main);
+  transform: rotate(-90deg);
+}
+
+.serverNameBlock {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.serverNameBlock h3 {
+  font-size: 16px;
+}
+
+.serverInfo p {
+  font-size: 14px;
+}
+
+.status.players {
+  color: rgb(102, 232, 102);
+}
+
+.status.offed {
+  color: rgb(225, 54, 71);
+}
+
+.status.restart {
+  color: rgba(255, 159, 64);
+}
+
+.status.staring {
+  color: rgb(241, 226, 56);
+}
+
+.status {
+  font-size: 15px !important;
+  font-weight: 600;
+  margin-right: 7px;
+}
+
+.information > h3 {
+  font-size: 18px;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.edit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  margin-left: auto;
+  color: #6a737d;
+  padding: 2px 7px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: .2s all;
+  border: 2px solid transparent;
+  user-select: none;
+}
+
+.edit:active {
+  transform: scale(0.95);
+}
+
+.edit:hover {
+  color: #fffffe;
+  background-color: var(--bg-color-els);
+  border: 2px solid var(--bg-color-els-sec);
+}
+
+.edit svg {
+  width: 12px;
+  height: 12px;
+  margin-right: 3px;
+}

@@ -1,0 +1,77 @@
+.mod {
+  break-inside: avoid;
+  flex: 1 0 auto;
+  border-radius: 8px;
+  padding: 7px 12px;
+}
+
+.icon {
+  width: 30px;
+  aspect-ratio: 1/1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  background-color: var(--bg-color-els);
+  border: 2px solid var(--bg-color-els-sec);
+  border-radius: 8px;
+}
+
+.icon svg {
+  width: 55%;
+  fill: #8b96a3;
+}
+
+.visible {
+  margin-right: 10px;
+}
+
+.trash svg {
+  fill: #fc8c92;
+}
+
+.modWrapper {
+  margin-bottom: 5px;
+  align-items: center;
+  display: flex;
+}
+
+.mod:hover {
+  cursor: pointer;
+  background-color: var(--bg-color-els);
+}
+
+.name {
+  margin-right: 10px;
+  font-weight: 400;
+  font-size: 16px;
+  align-items: center;
+  display: inline-flex;
+  width: 100%;
+}
+
+.mod:hover .name {
+  color: #6078ff;
+}
+
+.mod:not(:nth-of-type(3)) {
+  margin-right: 10px;
+}
+
+.subMod {
+  margin-left: 15px;
+}
+
+.info {
+  max-width: 300px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+.info svg {
+  width: 9px;
+  margin-left: 7px;
+  height: 9px;
+  fill: #818c99;
+}

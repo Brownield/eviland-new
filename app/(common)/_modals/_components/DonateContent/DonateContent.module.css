@@ -1,0 +1,87 @@
+.backSteps span {
+    font-weight: 400;
+    cursor: pointer;
+
+    padding-bottom: 7px;
+    display: inline-flex;
+}
+
+.backSteps span:first-child {
+    margin-right: 15px;
+}
+
+.mainWrapper {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: stretch;
+}
+
+.titleRights {
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.rightsWrapper {
+    padding-top: 10px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    max-height: 480px;
+    padding-right: 5px;
+}
+
+.rights {
+    margin-left: 15px;
+    width: 350px;
+    flex: 0 0 350px;
+    border-radius: 8px;
+    overflow-y: auto;
+}
+
+.rightsWrapper::-webkit-scrollbar {
+    width: 5px;
+}
+
+.rightsWrapper::-webkit-scrollbar-thumb {
+    background: #2e3438;
+    border-radius: 5px;
+}
+
+.rightsWrapper::-webkit-scrollbar-track-piece {
+    background: transparent;
+    border-radius: 3px;
+}
+
+.info {
+    width: 100%;
+}
+
+.info h3 {
+    margin-bottom: 10px;
+}
+
+.item {
+    display: flex;
+    flex-flow: row nowrap;
+    margin-bottom: 5px;
+    align-items: stretch;
+}
+
+.icon {
+    flex: 0 0 30px;
+    width: 30px;
+}
+
+.text {
+    text-align: start;
+}
+
+.desc {
+    margin-bottom: 10px;
+}
+
+.error {
+    font-size: 14px;
+    margin-top: 5px;
+    max-width: 50%;
+    color: var(--color-red);
+}

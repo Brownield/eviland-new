@@ -1,0 +1,81 @@
+.form {
+  height: 363px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: stretch;
+}
+
+.wrapper {
+  display: flex;
+  flex-flow: column nowrap;
+  position: relative;
+  margin-top: 25px;
+}
+
+.inc {
+  line-height: 21px;
+  font-size: 15px;
+}
+
+.actions {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.button svg {
+  transform: rotate(-90deg);
+}
+
+.recovery {
+  color: var(--color-light);
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.recovery a, .inc a {
+  font-weight: 600;
+  color: var(--color-main);
+}
+
+.socialsLogin {
+  margin-top: 15px;
+}
+
+.socialsLogin svg {
+  margin-right: 10px;
+  height: 25px;
+  width: 25px;
+  fill: #6a737d !important;
+  transition: .1s fill;
+}
+
+.socialsLogin svg path {
+  transition: .1s fill;
+  fill: #6a737d !important;
+}
+
+.socialsLogin svg:hover {
+  cursor: pointer;
+}
+
+.socialsLogin svg:hover g path, .socialsLogin svg:hover circle {
+  fill: #fffffe !important;
+}
+
+.vkLogo {
+  margin-top: -3px;
+  height: 29px !important;
+  width: 29px !important;
+}
+
+.tgLogo {
+  margin-top: 2px;
+  margin-left: 3px;
+  height: 21px !important;
+  width: 21px !important;
+}
+
+.code {
+  margin-top: 20px;
+}

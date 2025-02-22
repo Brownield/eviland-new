@@ -1,0 +1,63 @@
+.wrapper {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapper::after {
+  background: linear-gradient(60deg, #00c27d, #a0d911);
+  background-size: 200% 200%;
+  animation: back 4s linear infinite alternate;
+  content: '';
+  z-index: -5;
+  top: 0;
+  left: 0;
+  position: absolute;
+  width: 100%;
+  height: 100vh;
+}
+
+@keyframes back {
+  from {
+    background-position: 0 100%;
+  }
+  to {
+    background-position: 100% 0;
+  }
+}
+
+.block {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+.block h2 {
+  color: #fffffe;
+  font-size: 40px;
+  margin-bottom: 3px;
+}
+
+.block p {
+  font-weight: 600;
+  color: #fffffe;
+  text-align: center;
+  font-size: 18px;
+}
+
+.block svg {
+  height: 150px;
+  width: 150px;
+  margin-bottom: 15px;
+  fill: #fffffe;
+}
+
+.logo {
+  margin-top: 5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 15px;
+}

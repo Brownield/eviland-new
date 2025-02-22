@@ -1,0 +1,83 @@
+.overlay {
+  padding: 50px 30px 70px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+
+.wrapper {
+  max-width: 1400px;
+}
+
+.title {
+  margin-bottom: 50px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 35px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-column-gap: 70px;
+  grid-row-gap: 20px;
+}
+
+.card {
+  max-width: 600px;
+  padding: 15px;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.card:hover {
+  opacity: 1;
+}
+
+.card svg {
+  width: 25px;
+  margin-top: 3px;
+  margin-right: 10px;
+}
+
+.card svg path {
+  fill: #fffffe;
+}
+
+.info {
+  width: calc(100% - 35px);
+}
+
+.info p {
+  color: var(--color-text);
+  font-size: 20px;
+  line-height: 26px;
+}
+
+.countsWrapper {
+  margin-top: 50px;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+}
+
+.countBlock {
+  margin: 0 -100px;
+  padding: 20px;
+}
+
+.countBlock h2 {
+  color: transparent;
+  font-size: 70px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  -webkit-text-stroke: 1px #fff;
+}
+
+.countBlock h3 {
+  margin-top: 7px;
+  font-weight: 800;
+  font-size: 25px;
+}

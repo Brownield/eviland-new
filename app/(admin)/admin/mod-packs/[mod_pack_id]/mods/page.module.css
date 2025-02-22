@@ -1,0 +1,82 @@
+.overlay {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.addMod {
+  margin-right: 15px;
+}
+
+.desc {
+  line-height: 22px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  max-width: 400px;
+}
+
+.modsContainer {
+  padding-top: 15px;
+  column-count: 3;
+}
+
+.charredBlock {
+  break-inside: avoid;
+  margin-left: 15px;
+}
+
+
+.filter {
+  display: flex;
+  margin: 10px 15px;
+  font-size: 19px;
+  font-weight: 600;
+  color: #6078ff;
+}
+
+.charredBlock:first-child .filter {
+  margin: 0 15px 10px 15px;
+}
+
+.searchModBlock {
+  user-select: none;
+  padding: 7px 12px;
+  border-radius: 12px;
+  background-color: var(--bg-color-els);
+  border: 2px solid var(--bg-color-els-sec);
+  cursor: pointer;
+  transition: .2s all;
+  margin-bottom: 7px;
+}
+
+.searchModBlock.disabled {
+  pointer-events: none;
+  opacity: .5;
+}
+
+.searchModBlock:not(.disabled):active {
+  transform: scale(0.97);
+}
+
+.searchModBlock:not(.disabled).selected {
+  border: 2px solid var(--color-main);
+}
+
+.searchModDesc {
+  margin-top: 3px;
+  font-size: 14px;
+}
+
+.createNewMod {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.createNewMod span {
+  cursor: pointer;
+  color: var(--color-main);
+  font-weight: 600;
+}
+
+.searchTitle {
+  margin-bottom: 10px;
+}

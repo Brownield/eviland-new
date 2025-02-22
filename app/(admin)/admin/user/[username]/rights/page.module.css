@@ -1,0 +1,80 @@
+.rightCard {
+  display: flex;
+  flex-flow: row nowrap;
+  padding: 7px 10px;
+  margin-top: 7px;
+  border-radius: 15px;
+  align-items: flex-start;
+}
+
+.groupRight {
+  cursor: not-allowed;
+}
+
+.rightCard {
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+}
+
+.container {
+  display: grid;
+  grid-gap: 15px;
+  grid-template-columns: 50% 50%;
+  padding-right: 15px;
+}
+
+.name {
+  color: #fffffe;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.subInfo {
+  display: flex;
+  flex-flow: row nowrap;
+  font-size: 14px;
+}
+
+.allowed {
+  color: #a0d911;
+}
+
+.disallowed {
+  color: #EB3941;
+}
+
+.mainDesc {
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.button {
+  margin-top: 15px;
+  height: 35px !important;
+}
+
+.action {
+  margin-left: auto;
+  display: flex;
+  height: 32px;
+  margin-top: 3px;
+  margin-bottom: 3px;
+  aspect-ratio: 1/1;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  cursor: pointer;
+  background-color: #2e3438;
+  border: 2px solid #343a3f;
+  transition: .1s all;
+}
+
+.action:active {
+  transform: scale(0.95);
+}
+
+.action svg {
+  fill: #f5222d;
+  width: 55%;
+  margin-right: 1px;
+}

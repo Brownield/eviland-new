@@ -1,0 +1,72 @@
+.desc {
+  max-width: 400px;
+  margin: 10px 0;
+}
+
+.formWrapper {
+  border-radius: 8px;
+  margin-top: 15px;
+  width: 330px;
+}
+
+.pay {
+  height: 37px;
+}
+
+.wrapper {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.wrapper > div:first-child {
+  flex: 1 0 auto;
+}
+
+.wrapper > div:last-child {
+  flex: 0 0 300px;
+}
+
+.icon {
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon svg {
+  height: 16px;
+  width: 16px;
+  fill: #6a737d;
+}
+
+@media screen and (max-width: 768px) {
+  .wrapper > div:last-child {
+    margin-left: 0;
+    margin-bottom: 10px;
+  }
+
+  .wrapper {
+    flex-flow: column-reverse nowrap;
+  }
+}
+
+/* TEMPORARY */
+
+.methods {
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.buttons {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.checkBox {
+  margin-left: 15px;
+}
+
+.avatar {
+  margin-right: 0;
+}

@@ -1,0 +1,74 @@
+.overlay {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.wrapper {
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.title {
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.wrapperContent {
+  min-width: 400px;
+  margin-right: 15px;
+}
+
+.ramWrapper {
+  margin-right: 15px;
+}
+
+.button {
+  margin-right: 15px;
+}
+
+.desc {
+  margin-top: 7px;
+  max-width: 700px;
+}
+
+.domShift {
+  margin-left: 15px;
+}
+
+.subtitle {
+  margin-bottom: 15px;
+}
+
+.select {
+  min-width: 270px;
+  margin-bottom: 10px !important;
+}
+
+.settings {
+  margin-right: 15px;
+}
+
+.container {
+  grid-column-gap: 15px;
+  display: grid;
+  align-items: flex-start;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.copy {
+  margin-top: 0 !important;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+  left: 0;
+  bottom: 15px;
+  position: sticky;
+}
+
+.error {
+  color: #fc3549;
+  font-size: 14px;
+}

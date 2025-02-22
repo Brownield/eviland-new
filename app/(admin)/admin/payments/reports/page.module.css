@@ -1,0 +1,70 @@
+.wrapperBlocksStats {
+  margin-bottom: 15px;
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.blockStat {
+  width: 290px;
+  padding: 15px;
+  border-radius: 12px;
+  border: 2px dashed #2e3438;
+  margin-right: 15px;
+}
+
+.blockStat hr {
+  border-radius: 8px;
+  margin-bottom: 7px;
+  height: 10px;
+  width: 10px;
+  border: none;
+  background-color: #99126b;
+}
+
+.blockStat:nth-of-type(2) hr {
+  background-color: #46b2fa;
+}
+
+.blockStat:nth-of-type(3) hr {
+  background-color: #FF8C00;
+}
+
+.moreStats {
+  max-width: 100%;
+  width: 750px;
+}
+
+.wrapperShifts {
+  margin-top: 20px;
+}
+
+.wrapperShifts>div>h2 {
+  margin-bottom: 5px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.wrapperShifts>div>h2>span {
+  margin-top: 4px;
+  color: #46b2fa;
+  font-size: 16px;
+  font-weight: 600;
+  margin-left: 7px;
+}
+
+.wrapperShifts>div>p:not(:last-child) {
+  margin-bottom: 5px;
+}
+
+.info {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+.info svg {
+  width: 9px;
+  margin-left: 4px;
+  height: 9px;
+  fill: #818c99;
+}

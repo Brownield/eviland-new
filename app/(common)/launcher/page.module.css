@@ -1,0 +1,147 @@
+.button {
+  margin-top: 15px;
+  border-radius: 25px;
+  padding: 12px 18px;
+  color: #000;
+  background-color: #fffffe;
+  display: flex;
+  align-items: center;
+  transition: background-color .1s;
+}
+
+.button:hover {
+  background-color: #fffffedd;
+}
+
+.button svg {
+  margin-right: 7px;
+  width: 15px;
+  height: 15px;
+}
+
+.oldLauncher {
+  cursor: pointer;
+  color: #2e343880;
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+.oldLauncher:hover {
+  color: #2e3438;
+}
+
+.oldLauncher svg {
+  margin-right: 0;
+  width: 14px;
+  height: 14px;
+}
+
+.overlay {
+  width: 100%;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column nowrap;
+}
+
+.mainTitle {
+  margin: 30px 0;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.mainTitle h2 {
+  font-size: 30px;
+}
+
+.mainTitle p {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 19px;
+  max-width: 500px;
+}
+
+.systems {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.system {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  padding: 15px;
+  width: 350px;
+}
+
+.system:nth-of-type(2) {
+  margin: 0 45px;
+}
+
+.system h3 {
+  display: flex;
+  align-items: center;
+  font-size: 25px;
+  margin-bottom: 7px;
+}
+
+.system h3 svg {
+  width: 25px;
+  height: 25px;
+  margin-right: 10px;
+}
+
+.system h3 path {
+  fill: #fffffe !important;
+}
+
+.requirements {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.requirement {
+  width: 380px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  padding: 20px;
+}
+
+.requirement h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.requirement p {
+  text-align: center;
+  margin-top: 5px;
+}
+
+.errors {
+  width: 700px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.error {
+  border: 2px dashed #2e3438;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.error p {
+  margin-top: 10px;
+}
+
+.error a {
+  color: var(--color-dark-title);
+}

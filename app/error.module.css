@@ -1,0 +1,36 @@
+.overlay {
+  width: 100vw;
+  height: calc(100vh - 100px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url(../public/pattern-center-light.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.block {
+  width: 700px;
+  height: 400px;
+  flex-flow: column nowrap;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+.block h2, .block h3 {
+  margin-bottom: 10px;
+}
+
+.block p {
+  margin-bottom: 20px;
+  max-width: 450px;
+  text-align: center;
+}
+
+.block svg {
+  fill: #fc8c92;
+  height: 70px;
+}

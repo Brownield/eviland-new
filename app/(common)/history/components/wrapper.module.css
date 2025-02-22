@@ -1,0 +1,9 @@
+.overlay {
+  margin-top: 70px;
+}
+
+.overlay p {
+  margin-top: 15px;
+  line-height: 30px;
+  font-size: 19px;
+}

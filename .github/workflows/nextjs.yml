@@ -1,0 +1,38 @@
+name: Deploy website on push
+
+on:
+  push:
+    tags:
+      - '**'
+
+jobs:
+  web-deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get latest code
+        uses: actions/checkout@v3
+
+      - name: Sync files woth host via SCP
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.HOST }}
+          username: ${{ secrets.USERNAME }}
+          password: ${{ secrets.PASSWORD }}
+          port: 22
+          rm: false
+          overwrite: true
+          source: ./*
+          target: ${{ secrets.DESTINATION_FOLDER }}
+
+      - name: Build and Deploy app in PM2
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.HOST }}
+          username: ${{ secrets.USERNAME }}
+          password: ${{ secrets.PASSWORD }}
+          script: |
+            cd ${{ secrets.DESTINATION_FOLDER }}
+            npm i --legacy-peer-deps
+            npm run build
+            pm2 reload frontend

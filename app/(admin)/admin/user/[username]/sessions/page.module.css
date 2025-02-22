@@ -1,0 +1,50 @@
+.wrapper {
+  margin-right: 30px;
+  width: 100%;
+  max-width: 450px;
+}
+
+.session {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: flex-start;
+  padding: 7px 10px;
+  border: 2px dashed #2e3438;
+  margin-top: 10px;
+  border-radius: 12px;
+}
+
+.session p {
+  margin-top: 5px;
+}
+
+.online {
+  color: var(--color-main);
+}
+
+.overlay {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.icon {
+  margin-left: auto;
+}
+
+.icon:hover {
+  cursor: pointer;
+}
+
+.icon:hover svg {
+  fill: #EB3941;
+}
+
+.icon:active {
+  transform: scale(0.95);
+}
+
+.icon svg {
+  width: 17px;
+  height: 17px;
+  transition: .2s all;
+}

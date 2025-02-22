@@ -1,0 +1,59 @@
+.container {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.title {
+  margin-bottom: 10px;
+}
+
+.addRight {
+  width: 350px;
+}
+
+.area {
+  height: 125px;
+}
+
+.area textarea {
+  resize: none;
+  height: 100%;
+}
+
+.sendWrapper {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.success {
+  color: var(--color-main);
+  font-size: 14px;
+  margin-left: 12px;
+}
+
+.rightsContainer {
+  position: relative;
+  flex: 1 0 auto;
+  max-width: 700px;
+  display: flex;
+  flex-flow: column nowrap;
+  margin-left: 15px;
+}
+
+.infoBlock {
+  max-width: 350px;
+  flex: 0 0 350px;
+  margin-left: 15px;
+}
+
+.imageRight {
+  border-radius: 12px;
+  margin-top: 5px;
+  max-height: 150px;
+  max-width: 100%;
+}
+
+.info {
+  margin-top: 5px;
+}

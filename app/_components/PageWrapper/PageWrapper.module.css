@@ -1,0 +1,13 @@
+.wrapper {
+  max-width: 1440px;
+  padding: 30px 20px;
+  width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+  .wrapper {
+    max-width: calc(100% - 30px);
+    margin: 15px;
+    width: 100%;
+  }
+}

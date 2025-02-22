@@ -1,0 +1,60 @@
+.values {
+  width: 100%;
+}
+
+.shifts .card {
+  max-width: 100% !important;
+}
+
+.shifts .card p {
+  flex: 0 0 16.667%;
+}
+
+.card {
+  display: flex;
+  flex-flow: row nowrap;
+  max-width: 900px;
+  padding: 10px;
+  border-radius: 12px;
+  margin-top: 8px;
+}
+
+.card p {
+  display: flex;
+  flex: 0 0 20%;
+}
+
+.card:first-child p {
+  color: #fffffe;
+  font-weight: 600;
+}
+
+.card:nth-of-type(2n) {
+  border: 2px dashed #2e3438;
+}
+
+.profit span {
+  color: var(--color-main);
+  font-weight: 600;
+}
+
+.profit {
+  align-items: center;
+  display: flex;
+}
+
+.profit svg {
+  fill: var(--chart-green);
+  width: 13px;
+  height: 13px;
+  margin-left: 3px;
+}
+
+.wrapperStats {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.wrapperStats > div {
+  flex: 1 0 auto;
+}

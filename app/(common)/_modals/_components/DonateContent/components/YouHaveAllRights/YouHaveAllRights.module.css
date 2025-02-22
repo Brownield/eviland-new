@@ -1,0 +1,15 @@
+.overlay svg {
+  margin-right: 10px;
+  fill: #99126b;
+  width: 15px;
+  height: 15px;
+}
+
+.overlay {
+  display: inline-flex;
+  padding: 10px 17px;
+  border-radius: 12px;
+  border: 2px dashed #99126b35;
+  align-items: center;
+  flex-flow: row nowrap;
+}

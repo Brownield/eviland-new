@@ -1,0 +1,108 @@
+.overlay {
+  display: flex;
+  flex-flow: row nowrap;
+  margin-bottom: 5px;
+  align-items: center;
+}
+
+.svg {
+  display: flex;
+  padding: 5px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background-color: rgba(51, 199, 103, 0.1);
+}
+
+.svg svg {
+  height: 15px;
+  width: 15px;
+  transition: none;
+}
+
+.overlay p {
+  display: flex;
+  flex-flow: row nowrap;
+  user-select: none;
+  font-size: 15px;
+}
+
+.overlay:hover p {
+  color: #fffffe;
+}
+
+.overlay .svg svg {
+  fill: #99126b;
+}
+
+.overlay .command {
+  margin-left: 4px;
+  margin-right: 4px;
+  color: #99126b;
+}
+
+.overlay.color1 .svg svg {
+  fill: #69d8fa;
+}
+
+.overlay.color2 .svg svg {
+  fill: #6977fa;
+}
+
+.overlay.color3 .svg svg {
+  fill: #fa6977;
+}
+
+.overlay.color1 .svg {
+  background-color: rgba(105, 216, 250, 0.1);
+}
+
+.overlay.color2 .svg {
+  background-color: rgba(105, 119, 250, 0.1);
+}
+
+.overlay.color3 .svg {
+  background-color: rgba(250, 105, 119, 0.1);
+}
+
+.overlay.color1 .command {
+  color: #69d8fa;
+}
+
+.overlay.color2 .command {
+  color: #6977fa;
+}
+
+.overlay.color3 .command {
+  color: #fa6977;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+}
+
+.info {
+  cursor: pointer;
+}
+
+.info svg {
+  width: 9px;
+  margin-left: 4px;
+  height: 9px;
+  fill: #818c99;
+}
+
+.image {
+  border: 1px solid #2e3438;
+  background-color: #f6f6f7;
+  user-select: none;
+  margin-top: 5px;
+  height: auto;
+  width: 325px;
+  border-radius: 8px;
+}
+
+.text {
+  flex-flow: column nowrap;
+  display: flex;
+}

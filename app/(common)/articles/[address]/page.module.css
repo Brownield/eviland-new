@@ -1,0 +1,31 @@
+.layout {
+  padding: 100px 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.content {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 20px;
+}
+
+.creating {
+  margin-bottom: 20px;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.creating hr {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-text);
+  margin: 0 10px;
+}
+
+.avatar {
+  border-radius: 50% !important;
+}

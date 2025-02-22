@@ -1,0 +1,185 @@
+.overlay {
+  width: 100%;
+  background-color: #23272A;
+  margin-bottom: -50px;
+
+  background-image: url(https://cdn.elician.ru/shared/web/pattern-center-dark.png);
+  background-size: 100%;
+}
+
+.overlay * {
+  color: #fffffe;
+}
+
+.headerWrapper {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url("https://cdn.elician.ru/shared/promo/factory/top-back.webp");
+  border-bottom: 2px solid #FDE778;
+}
+
+.block {
+  padding-bottom: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.header {
+  background-color: rgba(0, 0, 0, .7);
+  width: 100%;
+  height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header > div {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.header > div h1 {
+  font-size: 45px;
+}
+
+.header > div h2 {
+  color: #cbcbcb;
+  margin-top: 15px;
+  text-align: center;
+  font-size: 30px;
+  max-width: 900px;
+  font-weight: 600;
+}
+
+.header > div h3 {
+  margin-top: 20px;
+  font-size: 20px;
+}
+
+.yellow {
+  color: #FDE778;
+  text-shadow: 0 0 15px #FDE77855;
+}
+
+.red {
+  color: #fc3549;
+  text-shadow: 0 0 15px #fc354955;
+}
+
+.purple {
+  color: #6078ff;
+  text-shadow: 0 0 15px #6078ff55;
+}
+
+.green {
+  color: #00c27d;
+  text-shadow: 0 0 15px #00c27d55;
+}
+
+.orange {
+  color: #FC902A;
+  text-shadow: 0 0 15px #FC902A55;
+}
+
+.blockContainer {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  width: 100%;
+  max-width: 1400px;
+}
+
+.bigTitle {
+  margin-top: 100px;
+  font-size: 45px;
+}
+
+.bigSubTitle {
+  margin-bottom: 50px;
+  color: #cbcbcb;
+  margin-top: 15px;
+  text-align: center;
+  font-size: 30px;
+  max-width: 900px;
+  font-weight: 600;
+}
+
+.subBlock {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-top: 50px;
+  background-color: #272c2f;
+}
+
+.subBlockContent {
+  flex: 1 0 60%;
+  padding: 50px;
+}
+
+.mediumTitle {
+  line-height: 45px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 30px;
+}
+
+.smallTitle {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 30px;
+  color: #969696;
+  text-align: center;
+  max-width: 800px;
+}
+
+.mainText {
+  margin-top: 20px;
+  font-size: 21px;
+  color: #cbcbcb;
+  line-height: 34px;
+}
+
+.ph {
+  flex: 0 0 40%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.photo0 {
+  background-image: url("https://cdn.elician.ru/shared/promo/factory/spawn.webp");
+}
+
+.photo1 {
+  background-image: url("https://cdn.elician.ru/shared/promo/factory/quests.webp");
+}
+
+.photo2 {
+  background-image: url("https://cdn.elician.ru/shared/promo/factory/generation.webp");
+}
+
+.photo3 {
+  background-image: url("https://cdn.elician.ru/shared/promo/factory/ic2.webp");
+}
+
+.photo4 {
+  background-image: url("https://cdn.elician.ru/shared/promo/factory/armor.webp");
+}
+
+.photo5 {
+  background-image: url("https://cdn.elician.ru/shared/promo/factory/nuclear.webp");
+}
+
+.photo6 {
+  background-image: url("https://cdn.elician.ru/shared/promo/factory/infinity.webp");
+}
+
+.photo7 {
+  background-image: url("https://cdn.elician.ru/shared/promo/factory/landspaces.webp");
+}

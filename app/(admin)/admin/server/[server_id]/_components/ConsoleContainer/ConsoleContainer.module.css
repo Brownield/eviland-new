@@ -1,0 +1,16 @@
+.console {
+  margin-right: 15px;
+  max-width: calc(100% - 365px);
+  flex: 1 0 auto;
+}
+
+.fullscreen {
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  padding: 20px;
+  background-color: var(--bg-color-blocks);
+}

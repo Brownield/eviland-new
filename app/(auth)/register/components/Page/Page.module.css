@@ -1,0 +1,10 @@
+.logo {
+  display: flex;
+  justify-content: center;
+  margin: 30px auto 35px auto;
+}
+
+.logo svg {
+  height: 55px;
+  width: 55px;
+}

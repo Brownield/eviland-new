@@ -1,0 +1,74 @@
+.container {
+  max-width: 1300px;
+}
+
+.desc {
+  line-height: 23px;
+  margin-top: 7px;
+  max-width: 700px;
+}
+
+.roleTitle {
+  margin-top: 10px;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+}
+
+.roleTitle span {
+  margin-right: 7px;
+  border-radius: 50%;
+  height: 15px;
+  width: 15px;
+}
+
+.usersContainer {
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.user {
+  border-radius: 15px;
+  border: 2px dashed #2e3438;
+  width: 320px;
+  padding: 10px;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  margin-top: 10px;
+  margin-right: 10px;
+}
+
+.user .avatar {
+  border-radius: 50% !important;
+}
+
+.user > header {
+
+}
+
+.name {
+  font-size: 18px;
+  font-weight: 600;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+  margin-top: 5px;
+}
+
+.from {
+  font-size: 14px;
+}
+
+.from:nth-of-type(1) {
+  margin: 1px 0;
+}
+
+.server {
+  cursor: pointer;
+}
+
+.server:hover {
+  color: #6078ff;
+}

@@ -1,0 +1,112 @@
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card {
+  flex: 0 0 calc(20% - 12px);
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 15px;
+  border: 2px dashed #2e3438;
+}
+
+.card:not(:last-child) {
+  margin-right: 10px;
+}
+
+.card h2 {
+  font-size: 25px;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: flex-end;
+  margin-bottom: 3px;
+}
+
+.card>p {
+  font-size: 15px;
+  margin-top: 3px;
+}
+
+.comparison {
+  margin-bottom: 2px;
+  margin-left: 10px;
+  font-size: 16px;
+}
+
+.positive,
+.negative {
+  font-weight: 600;
+}
+
+.positive {
+  color: #99126b !important;
+}
+
+.negative {
+  color: #fa6977 !important;
+}
+
+.zero {
+  color: var(--chart-orange) !important;
+}
+
+.charts {
+  margin-top: 15px;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+}
+
+.charts>div {
+  flex: 0 0 calc(50% - 8px);
+}
+
+.charts>div:first-child {
+  margin-right: 15px;
+}
+
+.charts>div>h3 {
+  margin-bottom: 10px;
+}
+
+.bestPlayers {
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.bestPlayer {
+  margin-top: 15px;
+  margin-right: 15px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  padding: 15px;
+  border: 2px dashed #2e3438;
+  border-radius: 12px;
+  width: 150px;
+}
+
+.bestUsername {
+  font-weight: 700;
+  font-size: 19px;
+  color: #fffffe;
+  max-width: 100%;
+  padding: 0 5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bestPlayer>h3 {}
+
+.bestAvatar {
+  margin: 0 0 5px 0 !important;
+  border-radius: 50% !important;
+}
+
+.profit {
+  font-size: 14px;
+  margin-top: 3px;
+  font-weight: 600;
+  color: #99126b;
+}

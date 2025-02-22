@@ -1,0 +1,19 @@
+.wrapper {
+  padding-right: 100px;
+}
+
+.wrapper ul {
+  margin-bottom: 12px;
+  margin-top: 12px;
+  padding-left: 30px;
+}
+
+.wrapper ul > li {
+  line-height: 23px;
+  list-style: disc;
+  padding: 4px 0 4px 3px;
+}
+
+.wrapper ul > li::marker {
+  color: var(--color-main);
+}

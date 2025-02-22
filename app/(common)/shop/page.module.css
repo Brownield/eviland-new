@@ -1,0 +1,121 @@
+.wrapper {
+  padding-top: 100px !important;
+}
+
+.container {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(32%, 1fr));
+  grid-gap: 15px;
+}
+
+.itemWrapper {
+  overflow: hidden;
+  position: relative;
+  height: 100%;
+  transition: .2s all;
+}
+
+.item {
+  height: 100%;
+  display: flex;
+  flex-flow: column nowrap;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: rgba(39, 44, 47, 0.8);
+  border: 1px solid #2a2f33;
+}
+
+.item:hover + .hr {
+  top: 35px;
+  right: 35px;
+  height: 70px;
+  width: 70px;
+}
+
+.hr {
+  filter: blur(20px);
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  height: 50px;
+  width: 50px;
+  opacity: .5;
+  border-radius: 50%;
+  z-index: -2;
+  background-color: var(--color-main);
+  transition: .2s all;
+}
+
+.backTitle {
+  font-weight: 900;
+  filter: blur(9px);
+  position: absolute;
+  left: 15px;
+  bottom: 10px;
+  font-size: 100px;
+  width: 50px;
+  opacity: .3;
+  border-radius: 50%;
+  z-index: -2;
+  color: var(--color-main);
+  transition: .2s all;
+}
+
+.itemWrapper:hover {
+  transform: scale(1.02);
+}
+
+.desc {
+  margin-top: 5px;
+  line-height: 23px;
+}
+
+.wrapperButtons {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-column-gap: 10px;
+}
+
+.card {
+  display: flex;
+  flex-flow: row nowrap;
+  border-radius: 12px;
+  backdrop-filter: blur(15px);
+  background-color: rgba(35, 39, 42, 0.6);
+  border: 1px solid #2a2f33;
+  cursor: pointer;
+  margin-top: 10px;
+  padding: 12px 15px;
+  align-items: center;
+  transition: .1s all;
+}
+
+.card svg:first-of-type {
+  width: 13px;
+  height: 13px;
+  margin-right: 7px;
+  fill: var(--color-text);
+}
+
+.card svg:last-of-type {
+  margin-left: auto;
+  width: 12px;
+  height: 12px;
+  fill: var(--color-main);
+  transform: rotate(-90deg);
+  transition: .1s all;
+}
+
+.card:hover svg:last-of-type {
+  transform: rotate(-90deg) translateY(2px);
+}
+
+.card:hover {
+  background-color: #262a2d;
+}
+
+.card:active {
+  transform: scale(0.97);
+}

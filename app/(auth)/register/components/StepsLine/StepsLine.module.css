@@ -1,0 +1,16 @@
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10px, 1fr));
+  grid-gap: 10px;
+}
+
+.step {
+  border-radius: 5px;
+  height: 6px;
+  background-color: var(--bg-color-els);
+  transition: .2s transform;
+}
+
+.step.active {
+  background-color: var(--color-main);
+}

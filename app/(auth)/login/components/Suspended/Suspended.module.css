@@ -1,0 +1,17 @@
+.title {
+  margin-bottom: 10px;
+}
+
+.actions {
+  justify-content: space-between;
+  display: flex;
+  flex-flow: row nowrap;
+  position: absolute;
+  bottom: 35px;
+  width: calc(100% - 70px);
+}
+
+.text {
+  line-height: 23px;
+  margin-bottom: 20px;
+}

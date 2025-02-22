@@ -1,0 +1,43 @@
+.wrapper {
+  display: flex;
+  flex-flow: row nowrap;
+}
+
+.list {
+  flex: 0 0 350px;
+  margin-right: 20px;
+  padding-right: 20px;
+  border-right: 2px dashed #2e3438;
+}
+
+.content {
+  flex: 1 0 auto;
+}
+
+.card {
+  display: block;
+  border: 2px dashed var(--bg-color-els);
+  padding: 12px 17px;
+  border-radius: 12px;
+  margin-top: 10px;
+  transition: .2s all;
+}
+
+.card:hover, .card.active {
+  cursor: pointer;
+  border: 2px solid var(--bg-color-els-sec);
+  background-color: var(--bg-color-els);
+}
+
+.nothing {
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.add {
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: 5px;
+  font-weight: 600;
+  color: var(--color-main);
+}

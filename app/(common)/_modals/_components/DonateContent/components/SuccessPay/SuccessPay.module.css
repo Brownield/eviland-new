@@ -1,0 +1,20 @@
+.overlay {
+  height: 490px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column nowrap;
+}
+
+.overlay>svg {
+  fill: #99126b;
+  margin-bottom: 10px;
+  width: 80px;
+  height: 80px;
+}
+
+.button {
+  margin-top: 15px;
+  height: 35px;
+  border-radius: 12px;
+}
