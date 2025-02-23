@@ -1,18 +1,19 @@
 'use client'
 
-import { cache, createQuery } from '@farfetched/core'
-import { createEvent, createStore, sample } from 'effector'
 import { loginQuery } from '@/app/(auth)/login/model'
-import { query } from '@/app/lib/query'
-import { exchangeCoinsQuery } from '@/app/(common)/account/economy/components/Exchanger/model'
 import { registerQuery } from '@/app/(auth)/register/model'
 import { payItemQuery } from '@/app/(common)/_modals/ShopItem/model'
 import { shopPayKitQuery } from '@/app/(common)/_modals/ShopKit/model'
+import { exchangeCoinsQuery } from '@/app/(common)/account/economy/components/Exchanger/model'
+import { query } from '@/app/lib/query'
+import { cache, createQuery } from '@farfetched/core'
+import { createEvent, createStore, sample } from 'effector'
+import { query_new } from './lib/query_new'
 
 
 export const pullQuery = createQuery({
   name: 'commonPullQuery',
-  handler: async (location?: string) => await query('pulls.common', 'post', {
+  handler: async (location?: string) => await query_new('info', 'post', {
     location: location
   })
 })
@@ -24,7 +25,7 @@ const logoutQuery = createQuery({
 
 export const commonQuery = createQuery({
   name: 'commonQuery',
-  handler: async () => await query('common.init')
+  handler: async () => await query_new('init')
 })
 cache(commonQuery)
 
@@ -43,7 +44,7 @@ interface Session {
 }
 
 interface InitResponse {
-  mod_packs: {
+  servers: {
     list: any[],
     online: {
       current: number
@@ -54,7 +55,7 @@ interface InitResponse {
 }
 
 export const $common = createStore<InitResponse>({
-  mod_packs: {
+  servers: {
     list: [],
     online: {
       current: 0
@@ -93,13 +94,12 @@ sample({
   clock: pullQuery.$data,
   filter: res => typeof window !== 'undefined' && res?.type === 'reconnect',
   fn: () => window.location?.pathname,
-  target: pullQuery.start
 })
 
 sample({
   clock: pullQuery.$data,
   source: $common,
   filter: (_, res) => res?.type === 'reconnect',
-  fn: (state, payload) => ({ ...state, mod_packs: payload.mod_packs }),
+  fn: (state, payload) => ({ ...state, servers: payload.servers }),
   target: $common
 })

@@ -12,7 +12,7 @@ import { useClient } from '../../lib/hooks'
 
 export const GroupsMenu = () => {
 
-  const { mod_packs } = useUnit($common)
+  const { servers } = useUnit($common)
 
   const [ active, setActive ] = useState(false)
   const [ classes, setClasses ] = useState('')
@@ -59,7 +59,7 @@ export const GroupsMenu = () => {
       >
         <div className={s.content}>
           <div className={s.scrollBlock}>
-            {isClient && mod_packs.list.map(mod_pack => (
+            {isClient && servers.list.map(mod_pack => (
               <ActiveLink
                 className={s.card}
                 href={'/shop/donate/' + mod_pack.name}

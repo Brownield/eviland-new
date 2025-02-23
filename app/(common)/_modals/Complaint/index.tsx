@@ -29,7 +29,7 @@ export const Complaint = () => {
 
   const [ details, setDetails ] = useState('')
   const [ files, setFiles ] = useState<UploadedFile[]>([])
-  const { mod_packs } = useUnit($common)
+  const { servers } = useUnit($common)
 
   const [ mod_pack, set_mod_pack ] = useState()
   const [ server, set_server ] = useState()
@@ -122,7 +122,7 @@ export const Complaint = () => {
             onChange={set_mod_pack}
             value={mod_pack}
             placeholder="Выберите сборку"
-            options={mod_packs.list.map((mp: any) => ({
+            options={servers.list.map((mp: any) => ({
               name: mp.name + ' ' + mp.version,
               value: mp.id
             }))}
@@ -133,8 +133,8 @@ export const Complaint = () => {
             onChange={set_server}
             value={server}
             placeholder="Выберите сервер"
-            options={mod_packs.list.find(mp => mp.id === mod_pack)?.servers?.map((server: any) => ({
-              name: mod_packs.list.find(mp => mp.id === mod_pack)?.name + ' ' + server.postfix,
+            options={servers.list.find(mp => mp.id === mod_pack)?.servers?.map((server: any) => ({
+              name: servers.list.find(mp => mp.id === mod_pack)?.name + ' ' + server.postfix,
               value: server.id
             }))}
           />}

@@ -40,7 +40,7 @@ export const ServerCard = ({ st }: { st: any }) => {
             <div className={s.name}>
               <h4>{st.name}</h4>
               <div className={s.tags}>
-                {st.env_status === 2 ? (
+                {st.isBeta === 2 ? (
                   <Tip
                     tooltipClassName={s.tooltipTag}
                     content="Beta тест - это состояние сборки, когда она ещё тестируется, у таких сборок мы не можем гарантировать стабильность правильной работы"

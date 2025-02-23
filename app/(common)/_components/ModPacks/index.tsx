@@ -1,44 +1,44 @@
 'use client'
 
-import { useUnit } from 'effector-react'
-import { $common } from '@/app/model'
-import { useEffect, useState } from 'react'
 import s from '@/app/(common)/page.module.css'
+import { $common } from '@/app/model'
+import { useUnit } from 'effector-react'
+import { useEffect, useState } from 'react'
 import { ServerCard } from '../ServerCard'
 
-interface ModPack {
+interface Server {
   id: number,
-  version: string
+  gameVersion: string
 }
 
-type ModPacksType = Record<string, ModPack[]>
+type ServersType = Record<string, Server[]>
 
 export function ModPacks() {
-  const { mod_packs } = useUnit($common)
+  const { servers } = useUnit($common)
 
-  const [ arr, setArr ] = useState<ModPacksType>({})
+  const [arr, setArr] = useState<ServersType>({})
 
   useEffect(() => {
 
-    if (!mod_packs) return
+    if (!servers) return
 
-    let obj: ModPacksType = {}
+    let obj: ServersType = {}
 
-    mod_packs?.list.map((mod_pack: ModPack) => {
+    servers?.list.map((server: Server) => {
 
-      if (obj[mod_pack.version]) {
-        obj[mod_pack.version]?.push(mod_pack)
+      if (obj[server.gameVersion]) {
+        obj[server.gameVersion]?.push(server)
       } else {
-        obj[mod_pack.version] = [ mod_pack ]
+        obj[server.gameVersion] = [server]
       }
 
       return null
     })
 
     setArr(obj)
-  }, [ mod_packs ])
+  }, [servers])
 
-  return mod_packs && Object.values(arr).map((version_mod_packs, i: number) => {
+  return servers && Object.values(arr).map((version_servers, i: number) => {
     let version = Object.keys(arr)[i]
     return (
       <div key={version}>
@@ -46,7 +46,7 @@ export function ModPacks() {
           <hr />
           <span>{version}</span>
         </div>
-        {version_mod_packs.map((mod_pack: ModPack) => <ServerCard key={mod_pack.id} st={mod_pack} />)}
+        {version_servers.map((server: Server) => <ServerCard key={server.id} st={server} />)}
       </div>
     )
   })

@@ -10,9 +10,9 @@ interface SelectServerProps {
 
 export const SelectServer = ({ set_server_id, mod_pack_id }: SelectServerProps) => {
 
-  const { mod_packs } = useUnit($common)
+  const { servers } = useUnit($common)
 
-  const [ mod_pack ] = useState(mod_packs.list.find(mp => mp.id === mod_pack_id))
+  const [ mod_pack ] = useState(servers.list.find(mp => mp.id === mod_pack_id))
 
   useEffect(() => {
     if (mod_pack?.servers?.length < 2) {
