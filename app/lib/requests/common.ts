@@ -1,11 +1,12 @@
 import { serverRequest } from '@/app/lib/server-request'
+import { serverRequestNew } from '@/app/lib/server-request_new'
 
 export async function mainFx() {
   return await serverRequest('common.main')
 }
 
 export async function modPackFx(name: string) {
-  return await serverRequest('modpacks.single', 'post', { mod_pack_name: name })
+  return await serverRequestNew('servers/server', 'post', { server_name: name })
 }
 
 export async function modPackOnlineFx(name: string) {

@@ -25,7 +25,7 @@ export const ModPackCard = ({ servers }: { servers: any }) => {
         <p className={s.description}>{servers.description}</p>
         {servers.type ? (
           <p>
-            {servers.type?.title + ' '}
+            {servers.type[0]?.title + ' '}
             {servers.version}
           </p>
         ) : null}
