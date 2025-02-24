@@ -13,11 +13,11 @@ interface ModPacksListProps {
 
 export const ModPacksList = ({ className, children }: ModPacksListProps) => {
 
-  const { mod_packs } = useUnit($common)
+  const { servers } = useUnit($common)
   const isClient = useClient()
 
-  const transition = useTransition(mod_packs?.list, {
-    trail: 300 / mod_packs?.list?.length,
+  const transition = useTransition(servers?.list, {
+    trail: 300 / servers?.list?.length,
     from: { opacity: 0, scale: 0 },
     enter: { opacity: 1, scale: 1 },
     leave: { opacity: 0, scale: 0 }

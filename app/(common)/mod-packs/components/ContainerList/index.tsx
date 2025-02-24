@@ -10,7 +10,7 @@ export const ContainerList = () => {
     <PageWrapper className={s.containerWrapper}>
       <div className={s.container}>
         <ModPacksList className={s.list}>
-          {mp => <ModPackCard key={mp.id} mod_pack={mp} />}
+          {mp => <ModPackCard key={mp.id} servers={mp} />}
         </ModPacksList>
       </div>
     </PageWrapper>

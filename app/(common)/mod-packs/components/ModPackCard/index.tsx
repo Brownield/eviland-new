@@ -4,14 +4,14 @@ import { ServerStatusLap } from '@/app/(common)/mod-packs/components/ServerStatu
 
 import s from './ModPackCard.module.css'
 
-export const ModPackCard = ({ mod_pack }: { mod_pack: any }) => {
+export const ModPackCard = ({ servers }: { servers: any }) => {
   return (
-    <Link href={'/mod-packs/' + mod_pack.name} className={s.item}>
+    <Link href={'/mod-packs/' + servers.name} className={s.item}>
       <div className={s.online}>
         <Circle
-          text={mod_pack.online.current}
-          color={mod_pack.color}
-          percent={mod_pack.online.current / mod_pack.online.maximum * 100}
+          text={'0'}
+          color={servers.color}
+          percent={0 / 0 * 100}
           size={70}
           circRadius={28}
           circSize={34}
@@ -21,21 +21,21 @@ export const ModPackCard = ({ mod_pack }: { mod_pack: any }) => {
         />
       </div>
       <div>
-        <h3 className={s.title}>{mod_pack.name}</h3>
-        <p className={s.description}>{mod_pack.description}</p>
-        {mod_pack.type ? (
+        <h3 className={s.title}>{servers.name}</h3>
+        <p className={s.description}>{servers.description}</p>
+        {servers.type ? (
           <p>
-            {mod_pack.type?.title + ' '}
-            {mod_pack.version}
+            {servers.type?.title + ' '}
+            {servers.version}
           </p>
         ) : null}
 
-        {mod_pack.servers.length > 1 ? <div className={s.servers}>
+        {servers.length > 1 ? <div className={s.servers}>
 
-          {mod_pack.servers.map((server: any) =>
+          {servers.servers.map((server: any) =>
             <div key={server.id} className={s.server}>
               <ServerStatusLap status={server.status} />
-              <p>{mod_pack.short} {server.postfix}</p>
+              <p>{servers.short} {server.postfix}</p>
             </div>
           )}
 
