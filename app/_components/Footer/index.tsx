@@ -34,7 +34,7 @@ export const Footer = () => {
       <p className={s.credits}>Eviland не аффилирован Mojang и предоставляет пробную бесплатную версию Minecraft. Купить
         лицензию можно на Minecraft.net. Копирование сайта и любых его частей строго запрещено.
       </p>
-      <span className={s.creator}>BUILD ID: 87e493ddb46aff18efb790944d4a3161 </span>
+      <span className={s.creator}>BUILD ID: 87e49f3ddb46aff18efb790944d4a3161 </span>
     </div>
   )
 }
