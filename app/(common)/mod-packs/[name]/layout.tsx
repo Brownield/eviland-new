@@ -39,8 +39,6 @@ export default async function CommonLayout({
             { path: '/mod-packs/' + name, name: 'Основное', end: true },
             { path: '/mod-packs/' + name + '/online', name: 'Онлайн' },
             { path: '/mod-packs/' + name + '/assembling', name: 'Сборка' }
-            // { path: '/mod-packs/' + name + '/gallery', name: 'Галерея' },
-            // { path: '/mod-packs/' + name + '/reviews', name: 'Отзывы' },
           ]}
         />
 

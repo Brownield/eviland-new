@@ -19,8 +19,8 @@ export default async function ModPackPage({ params }: { params: { name: string }
           <h3>Информация</h3>
           <Property
             title="Тип сервера"
-            value={<>{type[0]?.title} {type[0]?.description ? <ServerType type={type[0]} /> : null}</>}
-            condition={type[0]}
+            value={<>{type?.title} {type?.description ? <ServerType type={type} /> : null}</>}
+            condition={type}
           />
           <Property
             title="Версия игры"

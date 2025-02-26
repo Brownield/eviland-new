@@ -6,7 +6,7 @@ export async function mainFx() {
 }
 
 export async function modPackFx(name: string) {
-  return await serverRequestNew('servers/server', 'post', { server_name: name })
+  return await serverRequestNew('servers/server', 'post', { name: name })
 }
 
 export async function modPackOnlineFx(name: string) {
@@ -18,5 +18,5 @@ export async function launcherFx() {
 }
 
 export async function donateFx(mod_pack_name: string) {
-  return await serverRequest('donate.groups', 'post', { mod_pack_name: mod_pack_name }, 'no-store')
+  return await serverRequestNew('donate/one', 'post', { name: mod_pack_name }, 'no-store')
 }
