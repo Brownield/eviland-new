@@ -1,21 +1,21 @@
 import s from '@/app/(auth)/login/components/page.module.css'
+import { loginQuery } from '@/app/(auth)/login/model'
+import { Button } from '@/app/_components/Button'
 import { Input } from '@/app/_components/Input'
+import { SafeLink } from '@/app/_components/SafeLink'
 import { Discord, DownArrow } from '@/app/assets'
 import { VkLogoChars } from '@/app/assets/svg/VkLogoChars'
-import { Button } from '@/app/_components/Button'
-import { useUnit } from 'effector-react/compat'
-import { loginQuery } from '@/app/(auth)/login/model'
-import { SafeLink } from '@/app/_components/SafeLink'
 import { useQueryError } from '@/app/lib/hooks'
+import { useUnit } from 'effector-react/compat'
 
 interface MainProps {
-  email: string,
+  login: string,
   password: string,
-  setEmail: (val: string) => void,
+  setLogin: (val: string) => void,
   setPassword: (val: string) => void,
 }
 
-export const MainLogin = ({ email, setEmail, password, setPassword }: MainProps) => {
+export const MainLogin = ({ login, setLogin, password, setPassword }: MainProps) => {
 
   const { pending } = useUnit(loginQuery)
   const { isError, message } = useQueryError(loginQuery)
@@ -41,8 +41,8 @@ export const MainLogin = ({ email, setEmail, password, setPassword }: MainProps)
           error={message}
           type="text"
           name="email"
-          value={email}
-          onChange={e => setEmail(e.target.value)}
+          value={login}
+          onChange={e => setLogin(e.target.value)}
           spellCheck={false}
           placeholder="Адрес электронной почты"
         />
@@ -78,7 +78,7 @@ export const MainLogin = ({ email, setEmail, password, setPassword }: MainProps)
 
         <Button
           type="submit"
-          disabled={!email || !password || isError}
+          disabled={!login || !password || isError}
           loading={pending}
           className={s.button}
         >

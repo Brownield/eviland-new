@@ -1,9 +1,9 @@
 'use client'
 
 import { createQuery } from '@farfetched/core'
-import { query } from '@/app/lib/query'
+import { query_new } from '@/app/lib/query_new'
 
 export const loginQuery = createQuery({
   name: 'LoginQuery',
-  handler: async data => await query('auth.login', 'post', data)
+  handler: async data => await query_new('session/login', 'post', data)
 })

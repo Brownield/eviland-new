@@ -68,7 +68,6 @@ export const $common = createStore<InitResponse>({
   .on(commonQuery.$pending, (st, pl) => ({ ...st, loading: pl }))
   .on(loginQuery.$data, (st: InitResponse, { type, session }) => {
     if (type !== 'success') return st
-    if (session?.type !== 'completed') return st
     return { ...st, session: session }
   })
   .on(exchangeCoinsQuery.$data, (st: InitResponse, { type, coins }) => {

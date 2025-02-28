@@ -75,7 +75,7 @@ export const Avatar = ({
               }}
             />
             <Link
-              className={s.avatar} style={{ backgroundImage: 'url(' + API_URL + 'user.skin?for=' + username + ')' }}
+              className={s.avatar} style={{ backgroundImage: 'url(' + 'https://api-bebra.brownield.ru/uploads/skins/Brownield.png' + ')' }}
               href={'/profile/' + username}
             >
               <div className={s.blackout}><p>Профиль</p></div>
@@ -117,7 +117,7 @@ export const Avatar = ({
               style={{ backgroundColor: role.color + '20', color: role.color }}
               className={s.role}
             >
-              {role.display_name + (role.server ? (' ' + role.server) : '')}
+              {role.displayName + (role.server ? (' ' + role.server) : '')}
             </p>))}
           </div>
         </div>
@@ -129,7 +129,7 @@ export const Avatar = ({
         href={'/profile/' + username}
         className={clsx(className, isNickname ? s.nickname : s.icon)}
         style={{
-          backgroundImage: 'url(' + API_URL + 'user.skin?for=' + username + '&type=2' + ')',
+          backgroundImage: 'url(' + 'https://api-bebra.brownield.ru/uploads/skins/Brownield.png' + '&type=2' + ')',
           width: size + 'px',
           height: size + 'px'
         }}

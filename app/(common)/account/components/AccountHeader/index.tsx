@@ -1,14 +1,12 @@
 'use client'
 
-import s from './AccountHeader.module.css'
-import { createRef, useEffect, useState } from 'react'
-import { useUnit } from 'effector-react'
-import { accountQuery } from '../../model'
 import { useOnClickOutside } from '@/app/lib/hooks'
-import Link from 'next/link'
-import { API_URL } from '@/app/lib/config'
-import { StatusEdit } from '../StatusEdit'
 import { $common } from '@/app/model'
+import { useUnit } from 'effector-react'
+import Link from 'next/link'
+import { createRef, useEffect, useState } from 'react'
+import { accountQuery } from '../../model'
+import s from './AccountHeader.module.css'
 
 export const AccountHeader = () => {
 
@@ -30,9 +28,9 @@ export const AccountHeader = () => {
       <Link
         href="/account/skin"
         className={s.head}
-        style={{ backgroundImage: 'url(' + API_URL + 'user.skin?for=' + session.username + '&mode=1&size=150px)' }}
+        style={{ backgroundImage: 'url(' + 'https://api-bebra.brownield.ru/uploads/skins/Brownield.png' + '&mode=1&size=150px)' }}
       />
-      <div className={s.user}>
+      {/* <div className={s.user}>
         <h1>{session.username}</h1>
         <div className={s.status}>
           <div className={s.circle} />
@@ -49,7 +47,7 @@ export const AccountHeader = () => {
             className={s.statusText}
           >{status}</p>}
         </div>
-      </div>
+      </div> */}
     </div>
   )
 }

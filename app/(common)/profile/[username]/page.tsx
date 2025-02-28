@@ -78,7 +78,7 @@ export default function ProfilePage({ params }: { params: { username: string } }
           <div className={s.avatarContainer}>
             <div
               className={s.avatar} style={{
-                backgroundImage: 'url(' + API_URL + 'user.skin?for=' + params.username + ')',
+                backgroundImage: 'url(' + 'https://api-bebra.brownield.ru/uploads/skins/Brownield.png' + ')',
                 transform: 'rotate(' + (scroll / 50) + 'deg)'
               }}
             />

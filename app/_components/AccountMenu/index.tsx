@@ -51,9 +51,9 @@ export const AccountMenu = () => {
         <h3 className={s.username}>{session.username}</h3>
         <p
           className={s.role}
-          onClick={() => session.access.can_open_panel ? router.push('/admin') : null}
+          
         >
-          {session.role.display_name}
+          {session.role.displayName}
         </p>
       </div>
 
@@ -63,7 +63,7 @@ export const AccountMenu = () => {
           onMouseLeave={closeTooltip}
           className={s.avatar}
           alt={session.username + 'Icon'}
-          src={API_URL + 'user.skin?for=' + session.username}
+          src={'https://api-bebra.brownield.ru/uploads/skins/Brownield.png'}
         />
       </Link>
 
@@ -86,8 +86,6 @@ export const AccountMenu = () => {
           <div className={s.hr}>
             <hr />
           </div>
-          {session.access.can_open_panel ?
-            <Link className={s.linkMenu} href="/admin"><Admin /> Панель управления</Link> : null}
           <Link className={s.linkMenu} href="/contacts"><Support /> Помощь</Link>
           <div onClick={logoutAction} className={clsx(s.linkMenu, s.logoutLink)}><Logout /> Выход</div>
         </div>

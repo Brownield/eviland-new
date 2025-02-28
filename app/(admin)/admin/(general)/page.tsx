@@ -21,7 +21,7 @@ export default function GeneralPage() {
         />
         <Property
           title="Игровая роль:"
-          value={user.role.display_name}
+          value={user.role.displayName}
         />
         <Property
           title="Роль выдана:"

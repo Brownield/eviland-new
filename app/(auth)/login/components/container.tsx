@@ -11,13 +11,13 @@ import { Suspended } from './Suspended'
 
 export const Container = () => {
 
-  const [ email, setEmail ] = useState('')
+  const [ login, setLogin ] = useState('')
   const [ password, setPassword ] = useState('')
   const [ code2fa, setCode2fa ] = useState('')
 
   const [ nextStep, setNextStep ] = useState(false)
 
-  const { data, start: login } = useUnit(loginQuery)
+  const { data, start: accountLogin } = useUnit(loginQuery)
 
   useEffect(() => {
     if (data?.type === 'need2fa') setNextStep(true)
@@ -26,8 +26,8 @@ export const Container = () => {
   const onSubmit = (e?: FormEvent<HTMLFormElement>) => {
     e?.preventDefault()
 
-    login({
-      email: email,
+    accountLogin({
+      login: login,
       password: password,
       code2fa: code2fa
     })
@@ -59,9 +59,9 @@ export const Container = () => {
         />
       ) : (
         <MainLogin
-          email={email}
+          login={login}
           password={password}
-          setEmail={setEmail}
+          setLogin={setLogin}
           setPassword={setPassword}
         />
       )}

@@ -88,12 +88,12 @@ export default function SkinPage() {
         <div className={s.skinBlock}>
           <img
             alt={'Skin player: ' + session.username}
-            src={API_URL + 'user.skin?id=' + session.id + '&mode=1&fields=noClock&hands=' + Number(data.format + 2) + '&salt=' + salt}
+            src={'https://api-bebra.brownield.ru/uploads/skins/Brownield.png' + '&mode=1&fields=noClock&hands=' + Number(data.format + 2) + '&salt=' + salt}
           />
           <hr />
           <img
             alt={'Skin player: ' + session.username}
-            src={API_URL + 'user.skin?id=' + session.id + '&mode=2&fields=noClock&hands=' + Number(data.format + 2) + '&salt=' + salt}
+            src={'https://api-bebra.brownield.ru/uploads/skins/Brownield.png' + '&mode=2&fields=noClock&hands=' + Number(data.format + 2) + '&salt=' + salt}
           />
         </div>
       </div>
@@ -143,7 +143,7 @@ export default function SkinPage() {
             <div className={s.skinBlock}>
               <img
                 alt={'Skin with clock player: ' + session.username}
-                src={API_URL + 'user.skin?id=' + session.id + '&mode=2&hands=' + Number(data.format + 2) + '&salt=' + salt}
+                src={'https://api-bebra.brownield.ru/uploads/skins/Brownield.png' + '&mode=2&hands=' + Number(data.format + 2) + '&salt=' + salt}
               />
             </div>
           </div>

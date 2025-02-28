@@ -1,16 +1,16 @@
 'use client'
 
-import s from './page.module.css'
-import { useUnit } from 'effector-react'
-import { $common } from '@/app/model'
-import { Property } from '@/app/_components/Property'
-import { decl } from '@/app/lib/string/decl'
-import Link from 'next/link'
-import { accountQuery } from './model'
-import { AccountHeader } from './components/AccountHeader'
 import { openGiftCodeModal } from '@/app/(common)/_modals/GiftCode/model'
 import { AnimatedDiv } from '@/app/_components/AnimatedDiv'
+import { Property } from '@/app/_components/Property'
 import { useLoad } from '@/app/lib/hooks'
+import { decl } from '@/app/lib/string/decl'
+import { $common } from '@/app/model'
+import { useUnit } from 'effector-react'
+import Link from 'next/link'
+import { AccountHeader } from './components/AccountHeader'
+import { accountQuery } from './model'
+import s from './page.module.css'
 
 export default function MainAccountPage() {
 
@@ -32,11 +32,11 @@ export default function MainAccountPage() {
           <div className={s.wrapperFinances}>
             <div className={s.currencyBlock}>
               <p>Ваши монеты</p>
-              <h3>{session.coins.toLocaleString()}</h3>
+              <h3>{session.coins}</h3>
             </div>
             <div className={s.currencyBlock}>
               <p>Баланс серверов</p>
-              <h3>{data.balance.summary.toLocaleString()}</h3>
+              <h3>{data.coins}</h3>
             </div>
           </div>
           <h3>Основная информация</h3>
@@ -57,7 +57,7 @@ export default function MainAccountPage() {
             />
             <Property
               title="Роль"
-              value={session.role.display_name}
+              value={session.role.displayName}
             />
             <Property
               title="Наиграно времени"
@@ -69,30 +69,30 @@ export default function MainAccountPage() {
           <h2 className={s.title}>Ваши привилегии</h2>
           <p>Список ваших привилегий <br /> на всём проекте</p>
 
-          <div className={s.groupsContainer}>
-            {data.groups.map((group: any) => (
-              <div key={group.name} className={s.groupCard}>
+          {/* <div className={s.groupsContainer}>
+            {data.group.map((groups: any) => (
+              <div key={groups.name} className={s.groupCard}>
                 <h3>
-                  {group.name}
+                  {groups.name}
 
-                  {group.space_type === 1 ? (
+                  {groups.space_type === 1 ? (
                     ' проекта'
-                  ) : group.space_type === 2 ? (
-                    ' на ' + group.space_info.name
+                  ) : groups.space_type === 2 ? (
+                    ' на ' + groups.space_info.name
                   ) : (
-                    ' на ' + group.space_info.mod_pack.name + ' ' + group.space_info.postfix
+                    ' на ' + groups.space_info.mod_pack.name + ' ' +groups.space_info.postfix
                   )}
 
-                  {group.extendIsReady ?
-                    <div className={s.extendSale}><p>-{group.extendSale} на продление</p></div> : null}
+                  {groups.extendIsReady ?
+                    <div className={s.extendSale}><p>-{groups.extendSale} на продление</p></div> : null}
                 </h3>
-                <p>{group.to ? <>Активно с {group.from} по {group.to}</> : 'Вечная привилегия'}</p>
-                {group.extendIsReady ?
+                <p>{groups.to ? <>Активно с {groups.from} по {groups.to}</> : 'Вечная привилегия'}</p>
+                {groups.extendIsReady ?
                   <div className={s.extend} onClick={() => null}><p>Продлить</p>
                   </div> : null}
               </div>
             ))}
-          </div>
+          </div> */}
 
           <div className={s.groupsLinks}>
             <Link href="/shop">Купить группу</Link>
