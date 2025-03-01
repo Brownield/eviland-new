@@ -1,25 +1,25 @@
 'use client'
 
-import s from './Avatar.module.css'
-import { API_URL } from '../../lib/config'
-import { Tip } from '../Tip'
-import Link from 'next/link'
-import { decl } from '../../lib/string/decl'
-import { Close, Complaint, Edit, Friends, Info, Key, Refresh, Tick, Trash } from '../../assets'
-import { clsx } from 'clsx'
-import { $user, miniProfileQuery } from '@/app/_components/Avatar/model'
-import { useUnit } from 'effector-react'
-import { OnlineCircle } from '@/app/_components/OnlineCircle'
+import { openComplaintModal } from '@/app/(common)/_modals/Complaint/model'
 import {
   acceptFriendQuery,
   addFriendQuery,
   rejectFriendQuery,
   removeFriendQuery
 } from '@/app/(common)/account/friends/model'
+import { $user, miniProfileQuery } from '@/app/_components/Avatar/model'
 import { Ellipsis } from '@/app/_components/Ellipsis'
+import { OnlineCircle } from '@/app/_components/OnlineCircle'
 import { $common } from '@/app/model'
+import { clsx } from 'clsx'
+import { useUnit } from 'effector-react'
+import Link from 'next/link'
 import { useState } from 'react'
-import { openComplaintModal } from '@/app/(common)/_modals/Complaint/model'
+import { Close, Complaint, Edit, Friends, Info, Key, Refresh, Tick, Trash } from '../../assets'
+import { API_URL } from '../../lib/config'
+import { decl } from '../../lib/string/decl'
+import { Tip } from '../Tip'
+import s from './Avatar.module.css'
 
 interface AvatarProps {
   size?: number,
@@ -201,7 +201,7 @@ const Actions = ({ user, get }: ActionsProps) => {
         <div className={s.svgIco}><Refresh /></div>
         Обновить
       </div>
-      {session.access.can_open_panel && <Link href={'/admin/user/' + username} className={s.action}>
+      {session.canEnterGiftCodes && <Link href={'/admin/user/' + username} className={s.action}>
         <div className={s.svgIco}><Edit /></div>
         Управление игроком
       </Link>}

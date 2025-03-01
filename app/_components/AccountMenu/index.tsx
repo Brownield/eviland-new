@@ -1,15 +1,14 @@
-import { Account, Admin, Crown, Logout, Profile, Settings, ShopBag, Support } from '../../assets'
 import { useEffect, useState } from 'react'
+import { Account, Admin, Crown, Logout, Profile, Settings, ShopBag, Support } from '../../assets'
 
-import s from './AccountMenu.module.css'
-import { clsx } from 'clsx'
-import { API_URL } from '@/app/lib/config'
-import Link from 'next/link'
-import { decl } from '@/app/lib/string/decl'
-import { useRouter } from 'next/navigation'
-import { useUnit } from 'effector-react'
-import { $common, logout } from '@/app/model'
 import { openReplenishmentModal } from '@/app/(common)/_modals/Replenishment/model'
+import { decl } from '@/app/lib/string/decl'
+import { $common, logout } from '@/app/model'
+import { clsx } from 'clsx'
+import { useUnit } from 'effector-react'
+import Link from 'next/link'
+import { useRouter } from 'next/navigation'
+import s from './AccountMenu.module.css'
 
 export const AccountMenu = () => {
 
@@ -51,7 +50,7 @@ export const AccountMenu = () => {
         <h3 className={s.username}>{session.username}</h3>
         <p
           className={s.role}
-          
+          onClick={() => session.canEnterGiftCodes ? router.push('/admin') : null}
         >
           {session.role.displayName}
         </p>
@@ -63,7 +62,7 @@ export const AccountMenu = () => {
           onMouseLeave={closeTooltip}
           className={s.avatar}
           alt={session.username + 'Icon'}
-          src={'https://api-bebra.brownield.ru/uploads/skins/Brownield.png'}
+          src={'https://api-bebra.brownield.ru/uploads/avatars/124599.jpg'}
         />
       </Link>
 
@@ -86,6 +85,8 @@ export const AccountMenu = () => {
           <div className={s.hr}>
             <hr />
           </div>
+          {session.canEnterGiftCodes ?
+            <Link className={s.linkMenu} href="/admin"><Admin /> Панель управления</Link> : null}
           <Link className={s.linkMenu} href="/contacts"><Support /> Помощь</Link>
           <div onClick={logoutAction} className={clsx(s.linkMenu, s.logoutLink)}><Logout /> Выход</div>
         </div>
