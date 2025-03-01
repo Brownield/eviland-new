@@ -20,7 +20,7 @@ export const pullQuery = createQuery({
 
 const logoutQuery = createQuery({
   name: 'logoutQuery',
-  handler: async () => await query('auth.logout')
+  handler: async () => await query_new('session/logout')
 })
 
 export const commonQuery = createQuery({
@@ -40,7 +40,8 @@ logoutQuery.finished.success.watch(() => {
 
 interface Session {
   username: string,
-  coins: number
+  coins: number,
+  group?: any[]
 }
 
 interface InitResponse {
