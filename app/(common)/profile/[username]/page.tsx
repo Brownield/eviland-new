@@ -4,20 +4,12 @@ import { $profile, profileQuery } from '@/app/(common)/profile/[username]/model'
 import { useUnit } from 'effector-react'
 import { useEffect, useState } from 'react'
 
-import {
-  acceptFriendQuery,
-  addFriendQuery,
-  rejectFriendQuery,
-  removeFriendQuery
-} from '@/app/(common)/account/friends/model'
+
 import { AnimatedDiv } from '@/app/_components/AnimatedDiv'
 import { Avatar } from '@/app/_components/Avatar'
-import { Button } from '@/app/_components/Button'
-import { Ellipsis } from '@/app/_components/Ellipsis'
 import { Property } from '@/app/_components/Property'
 import { Tip } from '@/app/_components/Tip'
-import { Close, ExternalLink, Logo } from '@/app/assets'
-import { API_URL } from '@/app/lib/config'
+import { ExternalLink, Logo } from '@/app/assets'
 import { decl } from '@/app/lib/string/decl'
 import { clsx } from 'clsx'
 import Link from 'next/link'
@@ -39,13 +31,7 @@ export default function ProfilePage({ params }: { params: { username: string } }
     return () => window.removeEventListener('scroll', () => setScroll(window.scrollY))
   }, [])
 
-  const deleteFriend = () => removeFriendQuery.start(params.username)
-  const addFriend = () => addFriendQuery.start(params.username)
-  const rejectFriend = () => rejectFriendQuery.start(params.username)
-  const acceptFriend = () => acceptFriendQuery.start(params.username)
 
-  const { pending: pendingAdd } = useUnit(addFriendQuery)
-  const { pending: pendingReject } = useUnit(rejectFriendQuery)
 
   return data && !pending && <AnimatedDiv className={s.overlay}>
     <header className={s.header}>
@@ -101,61 +87,6 @@ export default function ProfilePage({ params }: { params: { username: string } }
                 </Tip>}
               </div>
               {data.status && <p>{data.status}</p>}
-            </div>
-            <div className={s.actions}>
-              {data.actions.canBeFriends && (
-                <Button
-                  loading={pendingAdd}
-                  onClick={addFriend}
-                  className={s.friendButton}
-                >
-                  Добавить в друзья
-                </Button>
-              )}
-
-              {data.actions.isRequested && (
-                <Button
-                  loading={pendingReject}
-                  onClick={rejectFriend}
-                  className={s.friendButton}
-                  errored
-                  secondary
-                >
-                  Отменить запрос
-                </Button>
-              )}
-
-              {data.actions.isShipped && (
-                <div className={s.shipped}>
-                  {pendingReject || pendingAdd ? <div className={s.loading} /> : null}
-                  <Button
-                    onClick={acceptFriend}
-                    className={s.friendButton}
-                  >
-                    Принять заявку
-                  </Button>
-
-                  <Button
-                    onClick={rejectFriend}
-                    className={clsx(s.friendButton, s.closeButton)}
-                    errored
-                    secondary
-                  >
-                    <Close />
-                  </Button>
-                </div>
-              )}
-
-              {data.actions.isFriend && (
-                <div>
-                  <Ellipsis>
-                    <div onClick={deleteFriend} className={s.action}>
-                      <div className={s.rejectIco}><Close /></div>
-                      Удалить из друзей
-                    </div>
-                  </Ellipsis>
-                </div>
-              )}
             </div>
           </div>
         </div>

@@ -11,12 +11,9 @@ import {
   Skins,
   Voting
 } from '@/app/assets'
-import { $common } from '@/app/model'
-import { useUnit } from 'effector-react'
 
 export const AccountTemplateMenu = () => {
 
-  const { session } = useUnit($common)
 
   return (
     <aside className={s.menu}>

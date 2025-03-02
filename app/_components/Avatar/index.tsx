@@ -1,12 +1,7 @@
 'use client'
 
 import { openComplaintModal } from '@/app/(common)/_modals/Complaint/model'
-import {
-  acceptFriendQuery,
-  addFriendQuery,
-  rejectFriendQuery,
-  removeFriendQuery
-} from '@/app/(common)/account/friends/model'
+
 import { $user, miniProfileQuery } from '@/app/_components/Avatar/model'
 import { Ellipsis } from '@/app/_components/Ellipsis'
 import { OnlineCircle } from '@/app/_components/OnlineCircle'
@@ -15,7 +10,7 @@ import { clsx } from 'clsx'
 import { useUnit } from 'effector-react'
 import Link from 'next/link'
 import { useState } from 'react'
-import { Close, Complaint, Edit, Friends, Info, Key, Refresh, Tick, Trash } from '../../assets'
+import { Complaint, Edit, Friends, Info, Key, Refresh } from '../../assets'
 import { API_URL } from '../../lib/config'
 import { decl } from '../../lib/string/decl'
 import { Tip } from '../Tip'
@@ -42,7 +37,7 @@ export const Avatar = ({
 
   const get = () => miniProfileQuery.start(username)
 
-  const [ active, setActive ] = useState(false)
+  const [active, setActive] = useState(false)
 
   let timeout: NodeJS.Timeout
 
@@ -150,52 +145,23 @@ const Actions = ({ user, get }: ActionsProps) => {
   const { session } = useUnit($common)
   const { actions, username } = user
 
-  const deleteFriend = () => removeFriendQuery.start(username)
-  const addFriend = () => addFriendQuery.start(username)
-  const rejectFriend = () => rejectFriendQuery.start(username)
-  const acceptFriend = () => acceptFriendQuery.start(username)
-
   const complaint = useUnit(openComplaintModal)
 
   return (
     <Ellipsis className={s.ellipsis}>
-      {actions.isShipped && <div onClick={acceptFriend} className={s.action}>
-        <div className={clsx(s.svgIco, s.accept)}><Tick /></div>
-        Принять предложение
-      </div>}
-
-      {actions.isShipped && <div onClick={rejectFriend} className={s.action}>
-        <div className={clsx(s.svgIco, s.reject)}><Close /></div>
-        Отклонить предложение
-      </div>}
-
       {actions.isShipped && <hr className={s.actionLiner} />}
-
-      {actions.isRequested && <div onClick={rejectFriend} className={s.action}>
-        <div className={clsx(s.svgIco, s.reject)}><Close /></div>
-        Отменить запрос
-      </div>}
-
       {actions.isMine && <Link href="/account" className={s.action}>
         <div className={s.svgIco}><Key /></div>
         Мой аккаунт
       </Link>}
-
-      {actions.canBeFriends && <div onClick={addFriend} className={s.action}>
-        <div className={clsx(s.svgIco, s.plus)}><Close /></div>
-        Добавить в друзья
-      </div>}
-
       {!actions.isMine && <div className={s.action}>
         <div className={s.svgIco}><Friends /></div>
         Пригласить в игру
       </div>}
-
       {!actions.isMine && <div onClick={() => complaint(username)} className={s.action}>
         <div className={s.svgIco}><Complaint /></div>
         Пожаловаться
       </div>}
-
       <hr className={s.actionLiner} />
       <div onClick={get} className={s.action}>
         <div className={s.svgIco}><Refresh /></div>
@@ -205,10 +171,6 @@ const Actions = ({ user, get }: ActionsProps) => {
         <div className={s.svgIco}><Edit /></div>
         Управление игроком
       </Link>}
-      {user.isFriend && <div onClick={deleteFriend} className={s.action}>
-        <div className={clsx(s.svgIco, s.trash)}><Trash /></div>
-        Удалить из друзей
-      </div>}
     </Ellipsis>
   )
 }
