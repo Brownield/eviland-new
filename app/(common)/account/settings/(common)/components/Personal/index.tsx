@@ -1,21 +1,22 @@
-import s from './Personal.module.css'
-import React, { useState } from 'react'
-import { Input } from '@/app/_components/Input'
-import { Select } from '@/app/_components/Select'
-import { Prefix } from '@/app/_components/Prefix'
-import { Button } from '@/app/_components/Button'
-import { useUnit } from 'effector-react'
 import { changePersonalQuery } from '@/app/(common)/account/settings/(common)/model'
+import { Button } from '@/app/_components/Button'
+import { Input } from '@/app/_components/Input'
+import { Prefix } from '@/app/_components/Prefix'
+import { Select } from '@/app/_components/Select'
 import { useQueryError } from '@/app/lib/hooks'
+import { useUnit } from 'effector-react'
+import { useState } from 'react'
+import s from './Personal.module.css'
 
 export const Personal = ({ state }: { state: any }) => {
 
   const selectYear = new Date().getFullYear() - 8
 
   const [ gender, setGender ] = useState(state.gender)
-  const [ name, setName ] = useState(state.name ? state.name : '')
+  const [ name, setName ] = useState(state.session.userInfo.name)
   const [ day, setDay ] = useState(state.day)
   const [ month, setMonth ] = useState(state.month)
+  
   const [ year, setYear ] = useState(state.year)
 
   const { pending, start: changeQuery } = useUnit(changePersonalQuery)
@@ -55,6 +56,7 @@ export const Personal = ({ state }: { state: any }) => {
               value={day}
               onChange={value => change(setDay, value)}
               placeholder="День"
+              
             />
             <Select
               options={[

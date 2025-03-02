@@ -25,11 +25,11 @@ export default function EconomyPage() {
         {data.balance.servers.map((server: any) => <Property
           key={server.id}
           title={server.name}
-          value={decl('{} сиана', '{} сианы', '{} сиан', server.amount)}
+          value={decl('{} монета', '{} монеты', '{} монет', server.amount)}
         />)}
         <Property
           title="Общий баланс:"
-          value={decl('{} сиана', '{} сианы', '{} сиан', data.balance.common)}
+          value={decl('{} монета', '{} монеты', '{} монет', data.balance.common)}
         />
       </div>
 

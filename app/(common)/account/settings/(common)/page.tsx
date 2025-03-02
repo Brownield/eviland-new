@@ -6,12 +6,13 @@ import { settingsQuery } from '@/app/(common)/account/settings/(common)/model'
 import { Personal } from './components/Personal'
 import { AnimatedDiv } from '@/app/_components/AnimatedDiv'
 import { useLoad } from '@/app/lib/hooks'
+import { accountQuery } from '../../model'
 
 export default function MainPage() {
 
-  useLoad(settingsQuery)
+  useLoad(accountQuery)
 
-  const { data } = useUnit(settingsQuery)
+  const { data } = useUnit(accountQuery)
 
   return (
     data && <AnimatedDiv>
@@ -25,7 +26,7 @@ export default function MainPage() {
       <p className={s.desc}>Вы можете управлять основной электронной почтой, а также добавлять и убирать
         дополнительные.</p>
 
-      <p className={s.email}>Основная почта: <span>{data?.email}</span></p>
+      <p className={s.email}>Основная почта: <span>{data.session.email}</span></p>
     </AnimatedDiv>
   )
 }

@@ -21,20 +21,17 @@ export const deleteCloakQuery = createQuery({
   handler: async () => await query('user.cloak', 'delete')
 })
 
-connectQuery({
-  source: changeSkinTypeQuery,
-  target: getSkinPageQuery
-})
 
-connectQuery({
-  source: buyCloakQuery,
-  target: getSkinPageQuery
-})
 
-connectQuery({
-  source: deleteCloakQuery,
-  target: getSkinPageQuery
-})
+// connectQuery({
+//   source: buyCloakQuery,
+//   target: getSkinPageQuery
+// })
+
+// connectQuery({
+//   source: deleteCloakQuery,
+//   target: getSkinPageQuery
+// })
 
 export const uploadSkinQuery = createQuery({
   name: 'uploadSkinQuery',

@@ -1,10 +1,9 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 import s from './page.module.css'
 
-import { clsx } from 'clsx'
 import { useUnit } from 'effector-react'
 import {
   buyCloakQuery,
@@ -15,15 +14,15 @@ import {
   uploadSkinQuery
 } from './model'
 
-import { $common } from '@/app/model'
-import { API_URL } from '@/app/lib/config'
-import { Preloader } from '@/app/_components/Preloader'
+import { AnimatedDiv } from '@/app/_components/AnimatedDiv'
 import { Button } from '@/app/_components/Button'
+import { Dropzone } from '@/app/_components/Dropzone'
+import { Preloader } from '@/app/_components/Preloader'
+import { useConfirmModal, useLoad } from '@/app/lib/hooks'
 import { decl } from '@/app/lib/string/decl'
 import { nanoid } from '@/app/lib/string/nanoid'
-import { useConfirmModal, useLoad } from '@/app/lib/hooks'
-import { Dropzone } from '@/app/_components/Dropzone'
-import { AnimatedDiv } from '@/app/_components/AnimatedDiv'
+import { $common } from '@/app/model'
+import { IdleAnimation, SkinViewer } from 'skinview3d'
 
 export default function SkinPage() {
 
@@ -55,28 +54,36 @@ export default function SkinPage() {
   })
 
   useEffect(() => setSalt(nanoid()), [ dataUploadCloak, dataUploadSkin, dataDeleteCloak ])
+  const skinCanvas = useRef<HTMLCanvasElement>(null);
+  useEffect(() => {
+    if (!skinCanvas.current) return;
+    const skinViewer = new SkinViewer({
+        canvas: skinCanvas.current,
+        width: 220,
+        height: 440,
+    });
+
+    skinViewer.camera.position.x = -20;
+    skinViewer.camera.position.y = 20;
+    skinViewer.zoom = 0.8;
+    skinViewer.controls.enableZoom = false;
+
+    skinViewer.animation = new IdleAnimation();
+
+    skinViewer.loadSkin(`https://api-bebra.brownield.ru/uploads/skins/${session.username}.png`);
+    if(changeSkinTypeQuery.start(1)) skinViewer.playerObject.skin.modelType = 'slim';
+}, [data]);
 
   return (
     data && <AnimatedDiv>
       <h3 className={s.title}>Установка скина</h3>
 
-      <p className={s.descTitle}>Обратите внимание, расширение файла может быть только PNG. Формат скина (Alex или
-        Steve) поможет выбрать
-        правильное отображение скина.</p>
+      <p className={s.descTitle}>Обратите внимание, расширение файла может быть только PNG.</p>
 
       <div className={s.skinUpload}>
         {!pendingUploadSkin ? <div className={s.uploadBlock}>
           <div className={s.dropzone}>
-            <div className={s.format}>
-              <p
-                onClick={() => data.format !== 1 && changeSkinTypeQuery.start(1)}
-                className={clsx(s.card, data.format === 1 && s.active)}
-              >Alex</p>
-              <p
-                onClick={() => data.format !== 2 && changeSkinTypeQuery.start(2)}
-                className={clsx(s.card, data.format === 2 && s.active)}
-              >Steve</p>
-            </div>
+           
             <Dropzone
               onChange={file => upload(file, uploadSkinQuery.start)}
             />
@@ -86,15 +93,10 @@ export default function SkinPage() {
         </div> : <Preloader />}
 
         <div className={s.skinBlock}>
-          <img
-            alt={'Skin player: ' + session.username}
-            src={'https://api-bebra.brownield.ru/uploads/skins/Brownield.png' + '&mode=1&fields=noClock&hands=' + Number(data.format + 2) + '&salt=' + salt}
+          <canvas
+            ref={skinCanvas}
           />
-          <hr />
-          <img
-            alt={'Skin player: ' + session.username}
-            src={'https://api-bebra.brownield.ru/uploads/skins/Brownield.png' + '&mode=2&fields=noClock&hands=' + Number(data.format + 2) + '&salt=' + salt}
-          />
+         
         </div>
       </div>
 

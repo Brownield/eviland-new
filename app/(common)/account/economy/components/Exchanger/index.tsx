@@ -70,7 +70,7 @@ export const Exchanger = () => {
   return (
     <div>
       <h3>Обмен монет</h3>
-      <p className={s.desc}>Вы можете обменять свои монеты на сианы, по курсу 1 монета
+      <p className={s.desc}>Вы можете обменять свои монеты на эвики, по курсу 1 монета
         к {decl('{} сиане', '{} сианам', '{} сианам', data.course)}</p>
       <p className={s.balance}>У вас
         есть <span>{decl('{} монета', '{} монеты', '{} монет', session.coins)}</span></p>
@@ -100,7 +100,7 @@ export const Exchanger = () => {
           <Input
             disabled={pending}
             step={1}
-            prefix="Сианы"
+            prefix="Эвики"
             value={subCoins}
             onChange={changeSubCoins}
             className={s.inp}
