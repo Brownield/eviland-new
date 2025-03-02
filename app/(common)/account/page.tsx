@@ -34,26 +34,26 @@ export default function MainAccountPage() {
 							</div>
 							<div className={s.currencyBlock}>
 								<p>Баланс серверов</p>
-								<h3>{data.coins}</h3>
+								<h3>{data.session.coins}</h3>
 							</div>
 						</div>
 						<h3>Основная информация</h3>
 						<div>
 							<Property
 								title='День рождения'
-								value={data.birthDate}
-								condition={data.birthDate}
+								value={new Date(data.session.userInfo.birthDate).toLocaleString('ru')}
+								condition={data.session.userInfo.birthDate}
 							/>
 							<Property
 								title='Ваше имя'
-								value={data.name}
+								value={data.session.userInfo.name}
 								condition={data.name}
 							/>
-							<Property title='Дата регистрации' value={data.registered} />
+							<Property title='Дата регистрации' value={new Date(data.session.userInfo.registered).toLocaleString('ru')} />
 							<Property title='Роль' value={session.role.displayName} />
 							<Property
 								title='Наиграно времени'
-								value={decl(' час', ' часа', ' часов', data.online)}
+								value={decl(' час', ' часа', ' часов', data.session.userInfo.online)}
 							/>
 						</div>
 					</div>

@@ -28,7 +28,7 @@ export const AccountHeader = () => {
       <Link
         href="/account/skin"
         className={s.head}
-        style={{ backgroundImage: 'url(' + 'https://api-bebra.brownield.ru/uploads/avatars/124599.jpg' + '&mode=1&size=150px)' }}
+        style={{ backgroundImage: 'url(' + 'https://api-bebra.brownield.ru/uploads/avatars/124599.jpg' }}
       />
       {/* <div className={s.user}>
         <h1>{session.username}</h1>
