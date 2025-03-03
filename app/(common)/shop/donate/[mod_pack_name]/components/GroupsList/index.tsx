@@ -1,13 +1,13 @@
 'use client'
 
-import { animated, useTransition } from 'react-spring'
 import { Button } from '@/app/_components/Button'
+import { animated, useTransition } from 'react-spring'
 
-import s from './GroupsList.module.css'
+import { openDonateModal } from '@/app/(common)/_modals/Donate/model'
 import { DonateRight } from '@/app/_components/DonateRight'
 import { useClient } from '@/app/lib/hooks'
 import { useUnit } from 'effector-react'
-import { openDonateModal } from '@/app/(common)/_modals/Donate/model'
+import s from './GroupsList.module.css'
 
 export const GroupsList = ({ list, mod_pack_id }: { list: any[], mod_pack_id: number }) => {
 
@@ -32,10 +32,10 @@ export const GroupsList = ({ list, mod_pack_id }: { list: any[], mod_pack_id: nu
     >
       <div
         className={s.item}
-        onClick={() => open({ group_id: don.id, mod_pack_id: mod_pack_id })}
       >
         <header>
           <h2>{don.name}</h2>
+         
         </header>
         <main>
           {don.rights.map((right: any) => (<DonateRight
@@ -51,7 +51,8 @@ export const GroupsList = ({ list, mod_pack_id }: { list: any[], mod_pack_id: nu
             <p>{don.dep && ('Включает возможности ' + don.dep)}</p>
           </div>
           {!(i++ || 0)}
-          <Button className={s.button} secondary>Подробнее</Button>
+          <div className={s.priceBlock}> <h3>{don.price} Рублей</h3></div>
+          <Button className={s.button} >Купить</Button>
         </footer>
       </div>
     </animated.div>
