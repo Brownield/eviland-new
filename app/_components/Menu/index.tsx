@@ -40,7 +40,7 @@ export const Menu = ({ className }: Props) => {
           <div className={s.links}>
             <ActiveLink activeClassName={s.active} className={s.link} end href="/">Главная</ActiveLink>
             <ActiveLink activeClassName={s.active} className={s.link} href="/rules">Правила</ActiveLink>
-            <ActiveLink activeClassName={s.active} className={s.link} href="/mod-packs">Наши сборки</ActiveLink>
+            <ActiveLink activeClassName={s.active} className={s.link} href="/mod-packs">Игровые сервера</ActiveLink>
 
             <GroupsMenu />
 

@@ -17,10 +17,7 @@ const Header = () => {
 
   return (
     <header className={s.header}>
-
-
       <Content scroll={scroll} />
-
     </header>
   )
 }

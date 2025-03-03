@@ -78,7 +78,7 @@ export default async function MainPage() {
           </div>
 
           <aside className={s.modPacks}>
-            <h1 className={s.title}>Наши сборки</h1>
+            <h1 className={s.title}>Игровые сервера</h1>
 
             <ModPacks />
           </aside>

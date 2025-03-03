@@ -58,8 +58,8 @@ export const ProjectFacts = async () => {
             <h3>Активных игроков в месяц</h3>
           </div>
           <div className={s.countBlock}>
-            <h2>N</h2>
-            <h3>Продуманных сборок</h3>
+            <h2>1</h2>
+            <h3>Продуманная сборока</h3>
           </div>
           <div className={s.countBlock}>
             <h2>{stats.code_lines}+</h2>
