@@ -2,7 +2,6 @@
   height: calc(85vh);
   width: 100%;
   position: relative;
-  border-bottom: 4px solid #99126b;
 
   display: flex;
   justify-content: center;
