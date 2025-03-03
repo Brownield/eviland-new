@@ -14,8 +14,7 @@ export default async function DonatePage({ params }: { params: { mod_pack_name: 
     <div className={s.overlay}>
       <div className={s.topWrapper}>
         <h1 className={s.title}>Привилегии на {params.mod_pack_name}</h1>
-        <p className={s.desc}>Поддержите наш проект, купив привилегию на сервере. Привилегии позволяют открыть
-          новые бонусы в игре и на сайте. Средства, вырученные с привилегий, идут на улучшение проекта.</p>
+        <p className={s.desc}>Выберите привилегию и получите доступ к дополнительным возможностям.</p>
       </div>
       <div className={clsx(s.mainWrapper, s.list)}>
         <div className={s.wrapperDonate}>
