@@ -16,7 +16,7 @@ export const SelectServer = ({ set_server_id, mod_pack_id }: SelectServerProps) 
 
   useEffect(() => {
     if (mod_pack?.servers?.length < 2) {
-      set_server_id?.(mod_pack?.servers[0]?.id)
+      set_server_id?.(mod_pack?.servers?.id)
     }
   }, [ mod_pack?.servers, set_server_id ])
 

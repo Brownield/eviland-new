@@ -22,7 +22,7 @@ export default function MainAccountPage() {
 	return (
 		data && (
 			<AnimatedDiv>
-				<AccountHeader />
+				{/* <AccountHeader /> */}
 
 				<div className={s.main}>
 					<div className={s.content}>

@@ -186,74 +186,7 @@ export default function PrivacyPage() {
             ]}
           />
         </PrivacySection>
-        <PrivacySection
-          placeholder={'Кто видит список моих друзей: '}
-        >
-          <Select
-            value={values.friends}
-            onChange={val => setValues({ ...values, friends: val })}
-            options={[
-              {
-                name: 'Только я',
-                value: 0
-              },
-              {
-                name: 'Друзья и их друзья',
-                value: 1
-              },
-              {
-                name: 'Все игроки',
-                value: 2
-              }
-            ]}
-          />
-        </PrivacySection>
-        <PrivacySection
-          placeholder={'Кто видит блок моих фотографий: '}
-        >
-          <Select
-            value={values.photo}
-            onChange={val => setValues({ ...values, photo: val })}
-            options={[
-              {
-                name: 'Только я',
-                value: 0
-              },
-              {
-                name: 'Только друзья',
-                value: 1
-              },
-              {
-                name: 'Все игроки',
-                value: 2
-              }
-            ]}
-          />
-        </PrivacySection>
-
-        {session.access.can_hide_online && <PrivacySection
-          placeholder={'Когда следует отображать меня в списке онлайн-игроков: '}
-        >
-          <Select
-            value={values.online}
-            onChange={val => setValues({ ...values, online: val })}
-            options={[
-              {
-                name: 'Всегда',
-                value: 0
-              },
-              {
-                name: 'До первого сообщения в чат',
-                value: 1
-              },
-              {
-                name: 'Никогда',
-                value: 2
-              }
-            ]}
-          />
-        </PrivacySection>}
-
+        
         {JSON.stringify(values) !== JSON.stringify(data) ? (
           <div>
             <Button

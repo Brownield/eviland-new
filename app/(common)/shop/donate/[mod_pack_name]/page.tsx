@@ -9,7 +9,6 @@ import s from './page.module.css'
 export default async function DonatePage({ params }: { params: { mod_pack_name: string } }) {
 
   const { list, rights, mod_pack_id } = await donateFx(params.mod_pack_name)
-  console.log('rights', list, rights, mod_pack_id)
 
   return (
     <div className={s.overlay}>

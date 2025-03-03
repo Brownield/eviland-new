@@ -8,7 +8,6 @@ import s from './page.module.css'
 export default async function ModPackPage({ params }: { params: { name: string } }) {
 
   const { gameVersion, name, about, type } = await modPackFx(params.name)
-  console.log('111', type)
   return (
     <AnimatedDiv>
       <h1 className={s.title}>{name} {gameVersion}</h1>
@@ -34,6 +33,6 @@ export default async function ModPackPage({ params }: { params: { name: string }
 
 export async function generateMetadata({ params }: { params: { name: string } }) {
   return {
-    title: 'Информация о сборке ' + params.name
+    title: 'Информация о сервере ' + params.name
   }
 }

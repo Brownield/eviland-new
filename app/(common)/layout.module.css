@@ -5,7 +5,6 @@
   align-items: center;
   flex-flow: column nowrap;
 
-  background-image: url(../../public/pattern-center-light.png);
   background-size: 95%;
   background-position: top center;
   background-repeat: no-repeat repeat;
