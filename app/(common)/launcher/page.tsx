@@ -17,7 +17,7 @@ export default async function Launcher() {
 
   return (
     <div className={s.overlay}>
-      <ParallaxTop image="https://cdn.elician.ru/shared/web/launcher.png">
+      <ParallaxTop image="https://api-bebra.brownield.ru/shared/загруженное.png">
         <h1>Портал в наш мир для тебя</h1>
         <h2>Eviland Client</h2>
         <a

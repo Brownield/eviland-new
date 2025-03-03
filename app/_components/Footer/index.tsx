@@ -11,19 +11,12 @@ export const Footer = () => {
           <Link href="/mod-packs">Серверы</Link>
           <Link href="/rules">Правила</Link>
         </div>
-        <div>
-          <h3>Навигация</h3>
-          <Link href="/account">Аккаунт</Link>
-          <Link href="/shop">Привилегии</Link>
-          <Link href="/launcher">Лаунчер</Link>
-          <Link href="/contacts">Помощь</Link>
-        </div>
+       
         <div>
           <h3>Разное</h3>
           <Link href="/rules/offer">Публичная оферта</Link>
           <Link href="/rules/secure">Обработка информации</Link>
           <Link href="/contacts">Обратная связь</Link>
-          <Link href="/brand">Бренд</Link>
         </div>
         <div>
           <h3>Социальность</h3>

@@ -124,7 +124,7 @@ export const Avatar = ({
         href={'/profile/' + username}
         className={clsx(className, isNickname ? s.nickname : s.icon)}
         style={{
-          backgroundImage: 'url(' + 'https://api-bebra.brownield.ru/uploads/skins/Brownield.png' + '&type=2' + ')',
+          backgroundImage: 'url(' + 'https://api-bebra.brownield.ru/uploads/avatars/124599.jpg' + ')',
           width: size + 'px',
           height: size + 'px'
         }}

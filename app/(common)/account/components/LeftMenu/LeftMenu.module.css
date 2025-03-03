@@ -44,10 +44,11 @@
 }
 
 .list a:hover, .list a.active {
-  color: #fffffe;
-  background-color: rgb(39, 44, 47);
-  border: 1px solid #2a2f33;
-  font-weight: 600;
+    backdrop-filter: blur(15px);
+    color: #fffffe !important;
+    font-weight: 600;
+    background-color: rgba(39, 44, 47, 0.4);
+    border: 1px solid rgba(42, 47, 51, 0.2);
 }
 
 .new {

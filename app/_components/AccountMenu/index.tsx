@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Account, Admin, Crown, Logout, Profile, Settings, ShopBag, Support } from '../../assets'
+import { Account, Admin, Crown, Logout, Settings, Support } from '../../assets'
 
 import { openReplenishmentModal } from '@/app/(common)/_modals/Replenishment/model'
 import { decl } from '@/app/lib/string/decl'
@@ -79,8 +79,6 @@ export const AccountMenu = () => {
           </header>
           <Link className={s.linkMenu} href="/account"><Account /> Личный кабинет</Link>
           <div onClick={openReplenishment} className={s.linkMenu}><Crown /> Пополнить баланс</div>
-          <Link className={s.linkMenu} href="/shop"><ShopBag /> Магазин</Link>
-          <Link className={s.linkMenu} href={'/profile/' + session.username}><Profile /> Мой профиль</Link>
           <Link className={s.linkMenu} href="/account/settings"><Settings /> Настройки</Link>
           <div className={s.hr}>
             <hr />

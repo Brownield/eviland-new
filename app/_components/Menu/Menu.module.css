@@ -7,7 +7,7 @@
   height: 70px;
   width: 100%;
   justify-content: center;
-  background-color: rgba(39, 44, 47, 0.6);
+  background-color: hsl(var(--background) / .6);
   border-bottom: 1px solid rgba(35, 39, 42, 0.1);
 }
 

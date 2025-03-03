@@ -11,7 +11,7 @@ export default function ContactPage() {
         <p>Свяжитесь с нами и мы решим любой вопрос, будь то сотрудничество или помощь с игрой. Обычно, мы отвечаем в
           течение нескольких минут.</p>
         <div className={s.wrapper}>
-          <a rel="noreferrer" target="_Blank" href="https://ds.elician.ru" className={s.card}>
+          <a rel="noreferrer" target="_Blank" href="https://ds.eviland.ru" className={s.card}>
             <h3>Discord</h3>
             <p>Присоединяйтесь к серверу и находите канал помощи. Если нужна личная связь, напишите любому
               администратору
@@ -19,13 +19,12 @@ export default function ContactPage() {
             <p className={s.link}>Перейти на discord.com <DownArrow /></p>
           </a>
 
-          <a rel="noreferrer" target="_Blank" href="https://vk.elician.ru" className={s.card}>
+          <a rel="noreferrer" target="_Blank" href="https://vk.eviland.ru" className={s.card}>
             <h3>ВКонтакте</h3>
             <p>У нашей группы открытые сообщения, пишите - вам ответят максимально быстро.</p>
             <p className={s.link}>Перейти на vk.com <DownArrow /></p>
           </a>
-
-          <a rel="noreferrer" target="_Blank" href="https://forum.elician.ru" className={s.card}>
+          <a rel="noreferrer" target="_Blank" href="https://forum.eviland.ru" className={s.card}>
             <h3>Форум</h3>
             <p>Переходите на наш форум, задайте любой вопрос там, вам поможет сообщество или администраторы.</p>
             <p className={s.link}>Перейти на наш форум <DownArrow /></p>
@@ -33,12 +32,12 @@ export default function ContactPage() {
 
           <div className={clsx(s.card, s.disabled)}>
             <h3>Почта</h3>
-            <p>Напишите на <span>support@elician.ru</span>. Письма на почту обрабатываются до 1 недели.</p>
+            <p>Напишите на <span>support@eviland.ru</span>. Письма на почту обрабатываются до 1 недели.</p>
           </div>
 
           <a
             rel="noreferrer" target="_Blank"
-            href="https://forum.elician.ru/index.php?/topic/41-частые-проблемы-в-лаунчере-и-клиентах-и-их-решения/"
+            href="https://forum.eviland.ru/index.php?/topic/41-частые-проблемы-в-лаунчере-и-клиентах-и-их-решения/"
             className={s.card}
           >
             <h3>Частые вопросы</h3>

@@ -13,7 +13,7 @@
 .content {
   margin-left: 30px;
   flex: 1 0 calc(100% - 300px);
-  background-color: var(--bg-color-blocks);
+  background-color: rgba(0,0,0,.4);
   border: 1px solid var(--bg-color-blocks-sec);
   border-radius: 12px;
   margin-bottom: 15px;

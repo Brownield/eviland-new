@@ -53,7 +53,7 @@ export default function IntegrationsPage() {
       <p className={s.desc}>Вы можете связать Discord аккаунт с игровым аккаунтом для использования дискорд сервера и
         других функций</p>
       {!data.ds.enabled ? (
-        <p className={s.disText}>Для связи с Discord <a href="https://ds.elician.ru" target="_Blank" rel="noreferrer">войдите
+        <p className={s.disText}>Для связи с Discord <a href="https://ds.eviland.ru" target="_Blank" rel="noreferrer">войдите
           на сервер</a> и следуйте инструкциям</p>
       ) : data.ds.pages.map((user: any) => (
         <div key={user.id} className={s.card}>

@@ -14,7 +14,7 @@
 
 .name span {
   align-items: flex-start;
-  background: #272C2F;
+  /* background: #272C2F; */
   display: inline;
   padding-right: 7px;
   position: relative;

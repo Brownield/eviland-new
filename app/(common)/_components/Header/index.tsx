@@ -1,9 +1,8 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import s from './header.module.css'
-import { Background } from './background'
 import { Content } from './content'
+import s from './header.module.css'
 
 const Header = () => {
 
@@ -19,7 +18,6 @@ const Header = () => {
   return (
     <header className={s.header}>
 
-      <Background scroll={scroll} />
 
       <Content scroll={scroll} />
 

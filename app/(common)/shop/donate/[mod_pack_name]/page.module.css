@@ -2,7 +2,7 @@
   padding: 130px 50px 50px 50px;
   min-height: 100vh;
   width: 100%;
-  background-color: #23272A;
+  /* background-color: #23272A; */
   display: flex;
   /*background-image: url("../../../../shared/ui/assets/images/donateOverlay.png");*/
   background-size: cover;
@@ -136,7 +136,7 @@
   max-width: 1000px;
   padding: 25px;
   border-radius: 15px;
-  background-color: #272C2F;
+  background-color: rgba(0, 0, 0, .4);
 }
 
 .faq h3 {

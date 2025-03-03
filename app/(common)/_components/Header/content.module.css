@@ -29,6 +29,15 @@
   font-size: 19px;
 }
 
+.rulesButton {
+  padding: 12px 13px;
+  width: 120px;
+  height: 100%;
+  font-size: 19px;
+  background-color: rgba(0, 0, 0, .3);
+  margin: 10px;
+}
+
 .splashesWrapper {
   justify-content: center;
   display: inline-flex;
