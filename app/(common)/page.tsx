@@ -1,15 +1,12 @@
+import Header from '@/app/(common)/_components/Header'
 import { ModPacks } from '@/app/(common)/_components/ModPacks'
 import { ProjectFacts } from '@/app/(common)/_components/ProjectFacts'
 import { SocialLink } from '@/app/(common)/_components/SocialLink'
 import { Avatar } from '@/app/_components/Avatar'
 import { Discord, VK } from '@/app/assets'
 import { mainFx } from '@/app/lib/requests/common'
-import dynamic from 'next/dynamic'
 import s from './page.module.css'
 
-const Header = dynamic(() => import('@/app/(common)/_components/Header'), {
-  ssr: false
-})
 
 export default async function MainPage() {
 
