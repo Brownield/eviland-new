@@ -6,19 +6,12 @@
   justify-content: center;
   align-items: center;
   display: flex;
-
-  background-color: #23272A;
-  background-image: url("https://sun9-38.userapi.com/impg/MTpJtEg54vbysDgyryrLVXfXR_P36_k7eetAHA/QHp9K0_jmo8.jpg?size=2560x1440&quality=95&sign=4ce188c665f11ea1c9fdc0378f1cb04f&type=album");
-  background-size: 150%;
-  background-position: center;
-
-  animation: back 45s linear infinite alternate;
 }
 
 .block {
   min-height: 435px;
   width: 460px;
-  background-color: rgba(39, 44, 47, 0.9);
+  background-color: rgba(0,0,0,.4);
   backdrop-filter: blur(10px);
   border: 1px solid #2a2f33;
   border-radius: 15px;
@@ -26,13 +19,4 @@
   overflow: hidden;
   padding: 35px;
   position: relative;
-}
-
-@keyframes back {
-  from {
-    background-size: 150%;
-  }
-  to {
-    background-size: 170%;
-  }
 }

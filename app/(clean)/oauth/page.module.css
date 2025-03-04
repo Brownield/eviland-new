@@ -5,18 +5,6 @@
   justify-content: center;
   align-items: center;
   background-color: #23272A;
-  background-image: url(../../../public/pattern-center-light.png);
-  background-size: 100%;
-  animation: back 45s linear infinite alternate;
-}
-
-@keyframes back {
-  from {
-    background-position: 25vh 0;
-  }
-  to {
-    background-position: 0 25vh;
-  }
 }
 
 .block {

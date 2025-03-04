@@ -2,10 +2,6 @@
   width: 100%;
   display: flex;
   justify-content: center;
-  background-image: url(../../../public/pattern-center-light.png);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
 }
 
 .overlay {

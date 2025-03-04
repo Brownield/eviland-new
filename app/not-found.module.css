@@ -20,10 +20,6 @@
 
 .overlay {
   width: 100%;
-  background-image: url(../public/pattern-center-light.png);
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  background-position: top center;
   display: flex;
   justify-content: center;
   align-items: center;

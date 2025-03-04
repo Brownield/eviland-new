@@ -1,12 +1,11 @@
 'use client'
 
-import { SubTitle } from '@/app/(auth)/components/SubTitle'
-import { FormEvent, useEffect, useState } from 'react'
-import { useUnit } from 'effector-react/compat'
 import { loginQuery } from '@/app/(auth)/login/model'
-import { MainLogin } from './main'
+import { useUnit } from 'effector-react/compat'
+import { FormEvent, useEffect, useState } from 'react'
 import { TOTPLogin } from './2fa'
 import { Form } from './form'
+import { MainLogin } from './main'
 import { Suspended } from './Suspended'
 
 export const Container = () => {
@@ -49,7 +48,6 @@ export const Container = () => {
 
   return (
     <Form onSubmit={onSubmit}>
-      <SubTitle>elician login</SubTitle>
 
       {nextStep ? (
         <TOTPLogin
