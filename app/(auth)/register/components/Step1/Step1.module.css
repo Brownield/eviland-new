@@ -1,9 +1,11 @@
 .actions {
-  display: flex;
-  position: absolute;
+  display: flex; 
   bottom: 35px;
   width: calc(100% - 70px);
   justify-content: right;
+  align-items: center;
+  justify-content: center;
+  margin: 0 35px;
 }
 
 .nextButton svg {

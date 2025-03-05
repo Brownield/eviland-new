@@ -1,4 +1,4 @@
-@import "variables.css";
+@import "./variables.css";
 
 * {
   -webkit-font-smoothing: antialiased;
@@ -90,7 +90,6 @@ textarea {
 
 .dangerSpan {
   color: #f5222d;
-  /*#cf1322*/
 }
 
 .warningSpan {
